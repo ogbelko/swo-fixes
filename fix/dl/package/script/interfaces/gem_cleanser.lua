@@ -7,10 +7,14 @@ function Win_GemCleanser:Init()
     self:RegisterEvent("gc_auto", function() if G() then G():Auto() end; return true end)
     self:RegisterEvent("gc_prev", function() if G() then G():PageBy(-1) end; return true end)
     self:RegisterEvent("gc_nextpage", function() if G() then G():PageBy(1) end; return true end)
-    for i = 1, 10 do
-        self:RegisterEvent("gc_dn" .. i, function() if G() then G():KeepStep(i, -1) end; return true end)
-        self:RegisterEvent("gc_up" .. i, function() if G() then G():KeepStep(i, 1) end; return true end)
-        self:RegisterEvent("gc_au" .. i, function() if G() then G():KeepAuto(i) end; return true end)
+    self:RegisterEvent("gc_view", function() if G() then G():ToggleView() end; return true end)
+    self:RegisterEvent("gc_sycee", function() if G() then G():OpenSycee() end; return true end)
+    for i = 1, 8 do
+        self:RegisterEvent("gc_dn" .. i, function() if G() then G():TargetStep(i, -1) end; return true end)
+        self:RegisterEvent("gc_up" .. i, function() if G() then G():TargetStep(i, 1) end; return true end)
+        self:RegisterEvent("gc_mo" .. i, function() if G() then G():ModeStep(i) end; return true end)
+        self:RegisterEvent("gc_pu" .. i, function() if G() then G():Move(i, -1) end; return true end)
+        self:RegisterEvent("gc_pd" .. i, function() if G() then G():Move(i, 1) end; return true end)
     end
     self:RegisterEvent("IDCANCEL", function() if G() then G():Close() end; return true end)
 end

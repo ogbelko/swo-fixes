@@ -1,5 +1,25 @@
 # Swordsman Classic — Client Patch Notes
 
+## New in v13
+**Auto Refine** (opens next to *Gear Enhance → Refinement*)
+- Lists your equipped gear: tick what to refine and set the order with the arrows
+- Puts the top piece and up to 5 Refinement Stones in, refines, and repeats until each piece reaches its cap, then moves to the next
+- Big stones first, without wasting EXP past the cap; untick the stone kinds you want to keep
+- Unbound gear only gets unbound stones and Coins unless you allow binding; never uses Sycee
+
+**Loot and instances**
+- Quick Settings → Dropped loot: **Decline** (Pass) next to Need and Greed
+- **Runs today** strip under the minimap: Mirage x/24, Vermin Moth / Spider / Centipede x/10, Demon Pit; resets at 08:00 server time, drag it anywhere (*Client Tweaks → Instances*)
+- Cycle of the Six Realms: Turn Card pressed at once for the team leader; Desert Town cutscenes skipped (*Client Tweaks → Instances*)
+
+**New window look**
+- Client Tweaks, Quick Settings, Minimal Settings, the gear tools, the Reforge tool, the searches and the EXP warning got a cleaner dark skin
+- Number boxes show their digits properly; percent stats show as % (not ×100); coin costs show with gold / silver / copper icons like the bag
+
+**Gem Cleanser**
+- Reworked planner, says why a cleanse failed and skips that gem for a while instead of getting stuck
+- Sycee calculator: how many crystals you are short and what they cost in Sycee
+
 ## New in v12
 **Performance** (*Client Tweaks → Performance*)
 - **Higher FPS cap in the world**: the game held itself to about 77 FPS (13 ms physics step); now your graphics card or DXVK sets the limit, and the CPU rests while it waits

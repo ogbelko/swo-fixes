@@ -1036,3 +1036,6 @@ swc_quick.xml -1 -1 0 Win_SwcQuick
 gem_cleanser.xml -1 -1 0 Win_GemCleanser
 gear_split.xml -1 -1 0 Win_GearSplit
 gem_combine.xml -1 -1 0 Win_GemCombine
+gem_sycee.xml -1 -1 0 Win_GemSycee
+run_count.xml -1 -1 0 Win_RunCount
+auto_refine.xml -1 -1 0 Win_AutoRefine

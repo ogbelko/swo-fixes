@@ -1,11 +1,11 @@
 {
   "name": "Swordsman Classic client fixes",
-  "version": 12,
+  "version": 13,
   "files": [
     {
       "path": "bin/xajh.exe",
-      "md5": "ecf0f6d2adec5b9fc5d229785541ec02",
-      "desc": "Game exe with all code changes, including the Client Tweaks window (ESC > Settings > System > Client Tweaks) where each fix can be switched on or off: borderless window, Night/Day only, FPS + Ping (every 3 s), health bars, bar numbers, Player Kills counter, chat keeps focus when you get hit, bigger world map (right-click = Back, opens zoomed out), short logo screen, skip server list, centred Action camera, Locked Target, Forced Move blocked, Tab ignore fix, mail Get All, Max Zoom, Zoom Speed, Display Mode, Compatibility mode, Minimal Mode fog, bag fix and search, stash and marketplace search, EXP warnings, boss tooltips, custom Minimal Mode (draw distances, grass / far terrain / ground paint, background FPS limit, players drawn, players without costumes, effect distance), the Celestial Reforge auto-reforge tool, and skills facing the camera while you hold the right mouse button. The windows and buttons come from the interface files below. New in v12: higher in-world FPS cap and background-window FPS limit (Client Tweaks > Performance), Mirage Cavern minimap arrows that walk you through each doorway (Client Tweaks > Mirage Cavern), General Power target mode per skill key, Alt + right-click opens a whole stack, loot auto-roll and System mail auto-claim (Quick Settings), FPS / ping and a Quick Settings cogwheel in the top bar, and the game-side parts of the Gem Cleanser, Multi Disassembly and Gem Auto-Combine tools. Also fixes the random crash after leaving an instance / changing map (two loading threads rebuilding the same shader at once).",
+      "md5": "7d6c750627b47b54837630d0a652eb8a",
+      "desc": "Game exe with all code changes, including the Client Tweaks window (ESC > Settings > System > Client Tweaks) where each fix can be switched on or off: borderless window, Night/Day only, FPS + Ping (every 3 s), health bars, bar numbers, Player Kills counter, chat keeps focus when you get hit, bigger world map (right-click = Back, opens zoomed out), short logo screen, skip server list, centred Action camera, Locked Target, Forced Move blocked, Tab ignore fix, mail Get All, Max Zoom, Zoom Speed, Display Mode, Compatibility mode, Minimal Mode fog, bag fix and search, stash and marketplace search, EXP warnings, boss tooltips, custom Minimal Mode (draw distances, grass / far terrain / ground paint, background FPS limit, players drawn, players without costumes, effect distance), the Celestial Reforge auto-reforge tool, and skills facing the camera while you hold the right mouse button. The windows and buttons come from the interface files below. New in v12: higher in-world FPS cap and background-window FPS limit (Client Tweaks > Performance), Mirage Cavern minimap arrows that walk you through each doorway (Client Tweaks > Mirage Cavern), General Power target mode per skill key, Alt + right-click opens a whole stack, loot auto-roll and System mail auto-claim (Quick Settings), FPS / ping and a Quick Settings cogwheel in the top bar, and the game-side parts of the Gem Cleanser, Multi Disassembly and Gem Auto-Combine tools. New in v13: Six Realms Turn Card pressed at once (team leader), Desert Town cutscenes skipped, Crystal Purchase prices for the Gem Cleanser Sycee calculator, loot auto-roll can Decline (Pass), the daily run counter (Mirage, Vermin, Demon Pit) and the Auto Refine tool on the Gear Refinement page. Also fixes the random crash after leaving an instance / changing map (two loading threads rebuilding the same shader at once).",
       "packed": "zlib",
       "url": "dl/bin/xajh.exe.z"
     },
@@ -29,6 +29,12 @@
       "url": "dl/package/gfx/界面/登陆界面水墨logo.gfx"
     },
     {
+      "path": "package/interfaces/auto_refine.xml",
+      "md5": "e52bff6747d5015a435c05a32a968a5e",
+      "desc": "Auto Refine window next to the Gear Refinement page: refines your equipped gear in the order you pick with your Refinement Stones.",
+      "url": "dl/package/interfaces/auto_refine.xml"
+    },
+    {
       "path": "package/interfaces/autoplayrecover.xml",
       "md5": "18770d5780e198796e63e99b449b8ccf",
       "desc": "Self-Cultivation Settings > Healing: new row 'World Energy below [0-200] auto-use item' in Rest Settings (uses a World Energy Remedy or Fresh Dragonspit Herb from your bag).",
@@ -42,8 +48,8 @@
     },
     {
       "path": "package/interfaces/client_tweaks_settings.xml",
-      "md5": "8c096a5c5e0bf50d20d464b2f0932168",
-      "desc": "The Client Tweaks window: on/off switches for every client fix, including the new Performance (FPS cap, background FPS) and Mirage Cavern sections.",
+      "md5": "9bf7dcc80d6bea3c9e3e56bff14441ac",
+      "desc": "The Client Tweaks window: on/off switches for every client fix, including the new Performance (FPS cap, background FPS) and Mirage Cavern sections. v13: new window look.",
       "url": "dl/package/interfaces/client_tweaks_settings.xml"
     },
     {
@@ -54,8 +60,8 @@
     },
     {
       "path": "package/interfaces/exp_replacement_warning.xml",
-      "md5": "86575452bcc5bbd2ba3bd35b22b1ede7",
-      "desc": "Warning before an EXP item with a different multiplier replaces your remaining EXP time.",
+      "md5": "ff4d890c611d4476dfd12319a8bbdef1",
+      "desc": "Warning before an EXP item with a different multiplier replaces your remaining EXP time. v13: new window look.",
       "url": "dl/package/interfaces/exp_replacement_warning.xml"
     },
     {
@@ -72,8 +78,8 @@
     },
     {
       "path": "package/interfaces/gameui.dcf",
-      "md5": "ff74ced24ec92f39eed8321ac958e789",
-      "desc": "Game window list: adds the Player Kills counter and the new Client Tweaks, search, EXP warning, Minimal Settings, Reforge tool, Quick Settings, Gem Cleanser, Multi Disassembly and Gem Auto-Combine windows.",
+      "md5": "64ca9d831c3f3ec42d53e53a44ce5311",
+      "desc": "Game window list: adds the Player Kills counter and the new Client Tweaks, search, EXP warning, Minimal Settings, Reforge tool, Quick Settings, Gem Cleanser, Multi Disassembly and Gem Auto-Combine windows, and (v13) the Gem Cleanser Sycee calculator, the runs-today strip and the Auto Refine window.",
       "url": "dl/package/interfaces/gameui.dcf"
     },
     {
@@ -85,21 +91,27 @@
     },
     {
       "path": "package/interfaces/gear_split.xml",
-      "md5": "453ca50448b6278e82254c86f16f8e83",
-      "desc": "Multi Disassembly, docks left of the Disassemble page: tick gear and it disassembles it piece by piece with your Disassembly Charms.",
+      "md5": "14290bda108bc5b0fd91204369190e09",
+      "desc": "Multi Disassembly, docks left of the Disassemble page: tick gear and it disassembles it piece by piece with your Disassembly Charms. v13: new window look.",
       "url": "dl/package/interfaces/gear_split.xml"
     },
     {
       "path": "package/interfaces/gem_cleanser.xml",
-      "md5": "0054016cb84aecc009151dcb3c661629",
-      "desc": "Gem Cleanser helper, docks left of the Gem Cleansing page: plans which gems to cleanse with your crystal income and does the next step with the game's own buttons.",
+      "md5": "f5c774379dd9c7ecad3bda64d1e30c5d",
+      "desc": "Gem Cleanser helper, docks left of the Gem Cleansing page: plans which gems to cleanse with your crystal income and does the next step with the game's own buttons. v13: new window look.",
       "url": "dl/package/interfaces/gem_cleanser.xml"
     },
     {
       "path": "package/interfaces/gem_combine.xml",
-      "md5": "5456e2cd46b16a23a52be75160853bf5",
-      "desc": "Gem Auto-Combine, docks left of the Gem Combination page: tick gems and it combines them with your Gem Combination Charms (optionally keeps combining what it makes).",
+      "md5": "93c997b7b8c17d1be002fbfb45466356",
+      "desc": "Gem Auto-Combine, docks left of the Gem Combination page: tick gems and it combines them with your Gem Combination Charms (optionally keeps combining what it makes). v13: new window look.",
       "url": "dl/package/interfaces/gem_combine.xml"
+    },
+    {
+      "path": "package/interfaces/gem_sycee.xml",
+      "md5": "06cb14b3fb43c02df5be175e780baee9",
+      "desc": "Gem Cleanser: Sycee cost window (crystals you are short and what they cost in Sycee).",
+      "url": "dl/package/interfaces/gem_sycee.xml"
     },
     {
       "path": "package/interfaces/inventory.xml",
@@ -151,8 +163,8 @@
     },
     {
       "path": "package/interfaces/minimal_custom.xml",
-      "md5": "ab26ab41ca353faa88a404b90e8dd5bf",
-      "desc": "The Minimal Settings window (ESC > Settings > System > Minimal Settings): draw distances, grass / far terrain / ground paint, presets, background FPS limit, players drawn, players without costumes, effect distance.",
+      "md5": "37c601929b5629d350e4d6b7490b7b2e",
+      "desc": "The Minimal Settings window (ESC > Settings > System > Minimal Settings): draw distances, grass / far terrain / ground paint, presets, background FPS limit, players drawn, players without costumes, effect distance. v13: new window look.",
       "url": "dl/package/interfaces/minimal_custom.xml"
     },
     {
@@ -169,20 +181,20 @@
     },
     {
       "path": "package/interfaces/qolbagfind.xml",
-      "md5": "428a0d48a0a950c66bc828ff404c49bd",
-      "desc": "Bag search bar (item name or item ID).",
+      "md5": "cbc5e46d716178cfd49eb21309724cd7",
+      "desc": "Bag search bar (item name or item ID). v13: new window look.",
       "url": "dl/package/interfaces/qolbagfind.xml"
     },
     {
       "path": "package/interfaces/qolmarketfind.xml",
-      "md5": "ca3af84097053c5a05e43e4e18339017",
-      "desc": "Marketplace search bar. It never buys anything.",
+      "md5": "0d19b82a9907419150bdabfeff4953e2",
+      "desc": "Marketplace search bar. It never buys anything. v13: new window look.",
       "url": "dl/package/interfaces/qolmarketfind.xml"
     },
     {
       "path": "package/interfaces/qolstashfind.xml",
-      "md5": "cbfd775f81e38bc72ae87d2610e3e5ee",
-      "desc": "Stash search bar.",
+      "md5": "b80440a6389e9abbdaa48ac3007b9014",
+      "desc": "Stash search bar. v13: new window look.",
       "url": "dl/package/interfaces/qolstashfind.xml"
     },
     {
@@ -193,9 +205,15 @@
     },
     {
       "path": "package/interfaces/reroll_tool.xml",
-      "md5": "05c19f8cc0676a267fefb8e8c3be6f5d",
-      "desc": "The Celestial Reforge auto-reforge window, opens on the left of the Reforge window: tick the stats / skills you want and it reforges until it gets them. New: \"Pay with Notes first, then Coins\".",
+      "md5": "9e3f36061c5ad6442ec894993e9a6a9f",
+      "desc": "The Celestial Reforge auto-reforge window, opens on the left of the Reforge window: tick the stats / skills you want and it reforges until it gets them. New: \"Pay with Notes first, then Coins\". v13: new window look.",
       "url": "dl/package/interfaces/reroll_tool.xml"
+    },
+    {
+      "path": "package/interfaces/run_count.xml",
+      "md5": "44991c3ad0f0533684bf148fe48964f9",
+      "desc": "Runs-today strip under the minimap: Mirage x/24, Vermin Lair Moth / Spider / Centipede x/10, Demon Pit (Client Tweaks > Instances).",
+      "url": "dl/package/interfaces/run_count.xml"
     },
     {
       "path": "package/interfaces/setting_fightoperation.xml",
@@ -235,8 +253,8 @@
     },
     {
       "path": "package/interfaces/swc_quick.xml",
-      "md5": "6906e55a729383534978260b9bcb6c2f",
-      "desc": "Quick Settings panel: name labels (names only, other guilds in red), Player kill counter, loot auto-roll, System mail auto-claim.",
+      "md5": "91768bae261a5523fc8939642f89357d",
+      "desc": "Quick Settings panel: name labels (names only, other guilds in red), Player kill counter, loot auto-roll, System mail auto-claim. v13: new window look.",
       "url": "dl/package/interfaces/swc_quick.xml"
     },
     {
@@ -259,6 +277,12 @@
       "url": "dl/package/script/instance_client.lua.z"
     },
     {
+      "path": "package/script/interfaces/auto_refine.lua",
+      "md5": "bd47120f1f8e3d944a66903b772e514f",
+      "desc": "Buttons of the Auto Refine window.",
+      "url": "dl/package/script/interfaces/auto_refine.lua"
+    },
+    {
       "path": "package/script/interfaces/client_tweaks_settings.lua",
       "md5": "e0e7fda55ce7ca4846b2f1539635606a",
       "desc": "Logic for the Client Tweaks window (choices saved in userdata\\ClientTweaks.ini).",
@@ -272,9 +296,10 @@
     },
     {
       "path": "package/script/interfaces/gameui.lua",
-      "md5": "15f3671f27e226b86c739b4f086e5221",
-      "desc": "Registers the new windows and runs the World Energy auto-use, Minimal Settings, the Celestial Reforge tool, General Power per-key target mode, Quick Settings (name labels, kill counter, loot auto-roll, System mail auto-claim), Alt + right-click stack opening, Gem Cleanser, Multi Disassembly, Gem Auto-Combine and the Mirage arrow step.",
-      "url": "dl/package/script/interfaces/gameui.lua"
+      "md5": "e8746a75ebef71e97265e3e8aa2a35ba",
+      "desc": "Registers the new windows and runs the World Energy auto-use, Minimal Settings, the Celestial Reforge tool, General Power per-key target mode, Quick Settings (name labels, kill counter, loot auto-roll, System mail auto-claim), Alt + right-click stack opening, Gem Cleanser, Multi Disassembly, Gem Auto-Combine and the Mirage arrow step. v13: new window look, Gem Cleanser rework (failure reasons, skip, Sycee calculator), percent stats and coin icons in the gear tools, loot Decline, runs-today strip, Auto Refine.",
+      "packed": "zlib",
+      "url": "dl/package/script/interfaces/gameui.lua.z"
     },
     {
       "path": "package/script/interfaces/gear_split.lua",
@@ -284,7 +309,7 @@
     },
     {
       "path": "package/script/interfaces/gem_cleanser.lua",
-      "md5": "a9d148fcedd0b93449867f2f9b12e1c2",
+      "md5": "ede8e2bd5aacfebc30d652e5b905cae9",
       "desc": "Gem Cleanser window script.",
       "url": "dl/package/script/interfaces/gem_cleanser.lua"
     },
@@ -293,6 +318,12 @@
       "md5": "1e0db2e3c8a19a9230cf9041b102e5ee",
       "desc": "Gem Auto-Combine window script.",
       "url": "dl/package/script/interfaces/gem_combine.lua"
+    },
+    {
+      "path": "package/script/interfaces/gem_sycee.lua",
+      "md5": "671bb5d6339b9fb3d78c582bdd8ea246",
+      "desc": "Buttons of the Gem Cleanser Sycee cost window.",
+      "url": "dl/package/script/interfaces/gem_sycee.lua"
     },
     {
       "path": "package/script/interfaces/maininfoleft.lua",
@@ -372,6 +403,264 @@
       "md5": "0ebc9899bff70d0672f88f79889c411c",
       "desc": "Greyed-out padlock for the per-key target mode on the Control Scheme page.",
       "url": "dl/package/surfaces/xajh/swc/锁定_不可用.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/band.tga",
+      "md5": "dc7e74e131217f1e768051fc930f8b2a",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/band.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/btn_d.tga",
+      "md5": "f18c0a511ca1c95e93162a56e1146701",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/btn_d.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/btn_h.tga",
+      "md5": "57a14a5a0dfba9c9b7ecd3b1afc20b52",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/btn_h.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/btn_n.tga",
+      "md5": "308499f6a2f1ee5799c33cc501efd981",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/btn_n.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/btn_x.tga",
+      "md5": "21215b640c7809f04c0dd131b90d6faf",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/btn_x.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/card.tga",
+      "md5": "4334216be1348ffbcf17938ab6a149a1",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/card.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/chk_off.tga",
+      "md5": "d7d5cfc7b5f6dfa9e5c6da7120a365fb",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/chk_off.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/chk_on.tga",
+      "md5": "9dc2d7458a951474626574b4ca8c3fcd",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/chk_on.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/close_d.tga",
+      "md5": "75b2af4db3db0215ebb8498852c98921",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/close_d.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/close_h.tga",
+      "md5": "08b1a305eb818116ac7886c525f153e2",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/close_h.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/close_n.tga",
+      "md5": "71e3c93dab624fe0700c975c1d60e5aa",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/close_n.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/down_d.tga",
+      "md5": "2eb98322c6dccf5a28e8e5a8dcf5f33b",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/down_d.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/down_h.tga",
+      "md5": "45ea70a3e43231a10f2fb3d84a8e8465",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/down_h.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/down_n.tga",
+      "md5": "c7a285720ce2aa8be0efc1fd4caf4ba6",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/down_n.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/down_x.tga",
+      "md5": "cf4847e7089e1fcf65afd95aecf12184",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/down_x.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/edit.tga",
+      "md5": "a24d0cc51273cc4c2d1da30dc09fa3ba",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/edit.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/left_d.tga",
+      "md5": "9ddeaa5259fd32d04059067abde9ee66",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/left_d.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/left_h.tga",
+      "md5": "055fcac411b691a7f273d6565a9eee47",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/left_h.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/left_n.tga",
+      "md5": "66b6c85cdaef01e4164e31c5f99833e0",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/left_n.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/left_x.tga",
+      "md5": "f5c64c0803e2d997fba7e4ae455ce790",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/left_x.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/minus_d.tga",
+      "md5": "01db8ab226f4917207eb16c4e2924987",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/minus_d.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/minus_h.tga",
+      "md5": "7b7ce26dc9626f848c975524f4aa9909",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/minus_h.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/minus_n.tga",
+      "md5": "a642e744012eb552f3d05b29a23da69f",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/minus_n.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/minus_x.tga",
+      "md5": "ef986703c1360e276b9019c69993763d",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/minus_x.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/panel.tga",
+      "md5": "a05bdebbfdfef16188ce1a31b578d999",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/panel.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/pbtn_d.tga",
+      "md5": "1f209cdd2d314d9e3c776e88b85806e6",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/pbtn_d.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/pbtn_h.tga",
+      "md5": "f9106032a8c8aa74f0fe4f2318d66479",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/pbtn_h.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/pbtn_n.tga",
+      "md5": "9308584b7fd8f9202e33c91ee6231170",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/pbtn_n.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/pbtn_x.tga",
+      "md5": "f52b6400b923d85e2c4e3acb1563f6d2",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/pbtn_x.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/plus_d.tga",
+      "md5": "76b32aa6560368495d5f36244b782d24",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/plus_d.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/plus_h.tga",
+      "md5": "a8b9d2c6cbd39c9b5d476df68ecbe665",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/plus_h.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/plus_n.tga",
+      "md5": "e6feb377b0fd5102b0ca74e2b7f27d3e",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/plus_n.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/plus_x.tga",
+      "md5": "07988b3c2f3d9a4b4e169f41f3e5ecb5",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/plus_x.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/right_d.tga",
+      "md5": "2e01f146d68c8dba53120d849e227254",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/right_d.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/right_h.tga",
+      "md5": "909650dfcf51d1adb96f226e87332949",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/right_h.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/right_n.tga",
+      "md5": "a58b60daa3316656e16ca68e0af54853",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/right_n.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/right_x.tga",
+      "md5": "70d2a0bc80594e253a0fcde442757c9b",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/right_x.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/row.tga",
+      "md5": "9db8846ba79fa5e5f5117a91d9b9a1a0",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/row.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/slot.tga",
+      "md5": "e47b5196ae15d81540f3a1633464482b",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/slot.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/up_d.tga",
+      "md5": "36de030171e090fe6b792a86de310963",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/up_d.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/up_h.tga",
+      "md5": "3be9aab2e87326a329404a1587f2f33f",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/up_h.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/up_n.tga",
+      "md5": "bf657c430928739f49baf9580ac36bdf",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/up_n.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/up_x.tga",
+      "md5": "f8d261291d7e57b0e4184400fe4bbbe2",
+      "desc": "Texture of the v13 window look (panels, buttons, tick boxes, arrows) used by the Client Tweaks, Quick Settings and gear tool windows.",
+      "url": "dl/package/surfaces/xajh/swc2/up_x.tga"
     },
     {
       "path": "package/surfaces/xajh/主界面/精简模式提示文字.tga",
