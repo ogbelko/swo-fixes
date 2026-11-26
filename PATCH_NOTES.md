@@ -1,5 +1,11 @@
 # Swordsman Classic — Client Patch Notes
 
+## New in v14
+**Runs today strip** (*Client Tweaks → Instances*)
+- Counts are saved in `userdata\RunsToday.txt` (one line per character), so they stay after closing the game; the file starts over every day at 08:00 server time
+- The client counts each entry itself, so Demon Pit no longer stops at 1; logging back in while still inside does not count twice
+- New: **Strange Paper**, times you took the team event *A World Without Thieves* today
+
 ## New in v13
 **Auto Refine** (opens next to *Gear Enhance → Refinement*)
 - Lists your equipped gear: tick what to refine and set the order with the arrows

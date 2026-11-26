@@ -1,6 +1,6 @@
 {
   "name": "Swordsman Classic client fixes",
-  "version": 13,
+  "version": 14,
   "files": [
     {
       "path": "bin/xajh.exe",
@@ -211,8 +211,8 @@
     },
     {
       "path": "package/interfaces/run_count.xml",
-      "md5": "44991c3ad0f0533684bf148fe48964f9",
-      "desc": "Runs-today strip under the minimap: Mirage x/24, Vermin Lair Moth / Spider / Centipede x/10, Demon Pit (Client Tweaks > Instances).",
+      "md5": "dfd1f85ffb026939086480e48125730c",
+      "desc": "Runs-today strip under the minimap: Mirage x/24, Vermin Lair Moth / Spider / Centipede x/10, Demon Pit and Strange Paper (A World Without Thieves). Counts are kept in userdata\\RunsToday.txt and survive a restart (Client Tweaks > Instances).",
       "url": "dl/package/interfaces/run_count.xml"
     },
     {
@@ -296,8 +296,8 @@
     },
     {
       "path": "package/script/interfaces/gameui.lua",
-      "md5": "e8746a75ebef71e97265e3e8aa2a35ba",
-      "desc": "Registers the new windows and runs the World Energy auto-use, Minimal Settings, the Celestial Reforge tool, General Power per-key target mode, Quick Settings (name labels, kill counter, loot auto-roll, System mail auto-claim), Alt + right-click stack opening, Gem Cleanser, Multi Disassembly, Gem Auto-Combine and the Mirage arrow step. v13: new window look, Gem Cleanser rework (failure reasons, skip, Sycee calculator), percent stats and coin icons in the gear tools, loot Decline, runs-today strip, Auto Refine.",
+      "md5": "a836dd77fa45d5281c3aa33d46cb75cd",
+      "desc": "Registers the new windows and runs the World Energy auto-use, Minimal Settings, the Celestial Reforge tool, General Power per-key target mode, Quick Settings (name labels, kill counter, loot auto-roll, System mail auto-claim), Alt + right-click stack opening, Gem Cleanser, Multi Disassembly, Gem Auto-Combine and the Mirage arrow step. v13: new window look, Gem Cleanser rework (failure reasons, skip, Sycee calculator), percent stats and coin icons in the gear tools, loot Decline, runs-today strip, Auto Refine. v14: runs-today counts kept in RunsToday.txt and counted by the client itself (Demon Pit fixed), Strange Paper counter.",
       "packed": "zlib",
       "url": "dl/package/script/interfaces/gameui.lua.z"
     },
