@@ -1,5 +1,8 @@
 # Swordsman Classic — Client Patch Notes
 
+## New in v16
+- Table and list dividers are thin lines again (they were drawn 9 px wide): Team up lists, Hero Information, guild and ranking tables and more
+
 ## New in v15
 **New window look**
 - Nearly every window got the dark modern skin: panels, buttons, tabs, check boxes and close buttons all match, with readable text everywhere
