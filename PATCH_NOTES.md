@@ -1,5 +1,25 @@
 # Swordsman Classic — Client Patch Notes
 
+## New in v17
+**Guild window**
+- Dark panels and light text on Guild Info, Members, Force and Alliance, plus their pop-ups (Application List, Rating List, Permissions, Force Structure, Alliance List, Guild Info card)
+- Member list headers line up with the columns; the LV column is centred; the bottom buttons no longer overlap
+- Estate: building names fit their name plates, LV labels sit beside them, the fund rows no longer run into the location
+- No more always-lit buttons in any guild window (Upgrade, Copy to Chat Bar, Respec, Confirm, Donate and others)
+
+**Friend list**
+- New dark rows with readable names (offline friends stay grey), a selected friend gets a gold edge
+- Profile area, Friends / Groups tabs, Gang / Tutor buttons and the bottom icon bar redone; Groups tab is dark too
+- Blacklist: list no longer under the tabs, channel ticks on a tidy grid; Chat Log tree no longer under the tabs
+
+**Other windows**
+- Character Detailed Info: Basic / Elemental tabs side by side; each element block has its icon and name
+- Cards window reworked so long attribute names fit
+- Fashion Dye, Coat Preview, Info page, VIP, Skill window, Customized Combo and Skill Scrolls fixes
+- Key Binds list no longer disappears when you click next to it
+- Other players' booths open docked to the left of the bag, like your own stall
+- Emperor's Bags open in their original order again
+
 ## New in v16
 - Table and list dividers are thin lines again (they were drawn 9 px wide): Team up lists, Hero Information, guild and ranking tables and more
 

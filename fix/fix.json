@@ -1,11 +1,11 @@
 {
   "name": "Swordsman Classic client fixes",
-  "version": 16,
+  "version": 17,
   "files": [
     {
       "path": "bin/xajh.exe",
-      "md5": "26b07403c16b679474a8790e539a4c57",
-      "desc": "Game exe with all code changes, including the Client Tweaks window (ESC > Settings > System > Client Tweaks) where each fix can be switched on or off: borderless window, Night/Day only, FPS + Ping (every 3 s), health bars, bar numbers, Player Kills counter, chat keeps focus when you get hit, bigger world map (right-click = Back, opens zoomed out), short logo screen, skip server list, centred Action camera, Locked Target, Forced Move blocked, Tab ignore fix, mail Get All, Max Zoom, Zoom Speed, Display Mode, Compatibility mode, Minimal Mode fog, bag fix and search, stash and marketplace search, EXP warnings, boss tooltips, custom Minimal Mode (draw distances, grass / far terrain / ground paint, background FPS limit, players drawn, players without costumes, effect distance), the Celestial Reforge auto-reforge tool, and skills facing the camera while you hold the right mouse button. The windows and buttons come from the interface files below. New in v12: higher in-world FPS cap and background-window FPS limit (Client Tweaks > Performance), Mirage Cavern minimap arrows that walk you through each doorway (Client Tweaks > Mirage Cavern), General Power target mode per skill key, Alt + right-click opens a whole stack, loot auto-roll and System mail auto-claim (Quick Settings), FPS / ping and a Quick Settings cogwheel in the top bar, and the game-side parts of the Gem Cleanser, Multi Disassembly and Gem Auto-Combine tools. New in v13: Six Realms Turn Card pressed at once (team leader), Desert Town cutscenes skipped, Crystal Purchase prices for the Gem Cleanser Sycee calculator, loot auto-roll can Decline (Pass), the daily run counter (Mirage, Vermin, Demon Pit) and the Auto Refine tool on the Gear Refinement page. Also fixes the random crash after leaving an instance / changing map (two loading threads rebuilding the same shader at once). New in v15: sub-bags, vending and Gear Upgrade dock to the bag; Gear Upgrade category tabs open and fold on click; Key Binds open straight in List Mode; Mirage Cavern entrance stairs; Six Realms card picks; companion Detailed Info element blocks centred; friendship leaf and points in private chat; two crash guards (runtime shader compile and the Exit window).",
+      "md5": "51f10ea35271f9ce0569c113f5a6747e",
+      "desc": "Game exe with all code changes, including the Client Tweaks window (ESC > Settings > System > Client Tweaks) where each fix can be switched on or off: borderless window, Night/Day only, FPS + Ping (every 3 s), health bars, bar numbers, Player Kills counter, chat keeps focus when you get hit, bigger world map (right-click = Back, opens zoomed out), short logo screen, skip server list, centred Action camera, Locked Target, Forced Move blocked, Tab ignore fix, mail Get All, Max Zoom, Zoom Speed, Display Mode, Compatibility mode, Minimal Mode fog, bag fix and search, stash and marketplace search, EXP warnings, boss tooltips, custom Minimal Mode (draw distances, grass / far terrain / ground paint, background FPS limit, players drawn, players without costumes, effect distance), the Celestial Reforge auto-reforge tool, and skills facing the camera while you hold the right mouse button. The windows and buttons come from the interface files below. New in v12: higher in-world FPS cap and background-window FPS limit (Client Tweaks > Performance), Mirage Cavern minimap arrows that walk you through each doorway (Client Tweaks > Mirage Cavern), General Power target mode per skill key, Alt + right-click opens a whole stack, loot auto-roll and System mail auto-claim (Quick Settings), FPS / ping and a Quick Settings cogwheel in the top bar, and the game-side parts of the Gem Cleanser, Multi Disassembly and Gem Auto-Combine tools. New in v13: Six Realms Turn Card pressed at once (team leader), Desert Town cutscenes skipped, Crystal Purchase prices for the Gem Cleanser Sycee calculator, loot auto-roll can Decline (Pass), the daily run counter (Mirage, Vermin, Demon Pit) and the Auto Refine tool on the Gear Refinement page. Also fixes the random crash after leaving an instance / changing map (two loading threads rebuilding the same shader at once). New in v15: sub-bags, vending and Gear Upgrade dock to the bag; Gear Upgrade category tabs open and fold on click; Key Binds open straight in List Mode; Mirage Cavern entrance stairs; Six Realms card picks; companion Detailed Info element blocks centred; friendship leaf and points in private chat; two crash guards (runtime shader compile and the Exit window). New in v17: booth windows of other players dock to the bag; Character Detailed Info: Basic / Elemental tabs side by side; friend list names readable on the new rows; Emperor's Bags back in their original order.",
       "packed": "zlib",
       "url": "dl/bin/xajh.exe.z"
     },
@@ -846,7 +846,7 @@
     },
     {
       "path": "package/interfaces/characterdetail.xml",
-      "md5": "0a68bca92e9fbfa0cd0bf61482b86160",
+      "md5": "f80cc3fdfe3cdcdd928e9beb274b3b30",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/characterdetail.xml"
     },
@@ -1422,7 +1422,7 @@
     },
     {
       "path": "package/interfaces/facebook.xml",
-      "md5": "411d943e427d244db4a298dacb2331a9",
+      "md5": "f9a4e937b010a45a386acaa056d707e3",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/facebook.xml"
     },
@@ -1464,7 +1464,7 @@
     },
     {
       "path": "package/interfaces/factionactivityopen.xml",
-      "md5": "1ad009378d7c8fb26e62f81f4e31cf77",
+      "md5": "7bb29aca590573f5cc34b731ec16801f",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionactivityopen.xml"
     },
@@ -1476,31 +1476,31 @@
     },
     {
       "path": "package/interfaces/factionalign.xml",
-      "md5": "c32811cf92cce4539eea330f16e139eb",
+      "md5": "8e90aedd3de62e2e69d6b08dcfbcad17",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionalign.xml"
     },
     {
       "path": "package/interfaces/factionaligninvite.xml",
-      "md5": "8eee2bc781d11b8c8b45a3d06f4c7bfc",
+      "md5": "e778479314e680d08b99e39118147025",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionaligninvite.xml"
     },
     {
       "path": "package/interfaces/factionalignlist.xml",
-      "md5": "1f2545bb81342b791537929db06afcae",
+      "md5": "33968d86343b7d27c35de8ccd71dfdd0",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionalignlist.xml"
     },
     {
       "path": "package/interfaces/factionapplylist.xml",
-      "md5": "f6eecfe4ce5b83e6c83264dcf006702c",
+      "md5": "5b63a0a9a95ba3c6686fdd6112681609",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionapplylist.xml"
     },
     {
       "path": "package/interfaces/factionaucgift.xml",
-      "md5": "7b12deddca7bea03a272c85181b291af",
+      "md5": "2798d736f9c200f7973c68cf620428c5",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionaucgift.xml"
     },
@@ -1512,13 +1512,13 @@
     },
     {
       "path": "package/interfaces/factionauctioncustomize.xml",
-      "md5": "4e1e90203f2bd8fca11325894a271e04",
+      "md5": "3579ea621ff420184a35d9f2012c956a",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionauctioncustomize.xml"
     },
     {
       "path": "package/interfaces/factionbasereopen.xml",
-      "md5": "3f7b3233dbe35ea10bdec7d4ff199ef6",
+      "md5": "2381c49a368aa5dc911af44a6cb35be2",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionbasereopen.xml"
     },
@@ -1536,7 +1536,7 @@
     },
     {
       "path": "package/interfaces/factioncard.xml",
-      "md5": "4f75e305e3f7fab5bb2f050da7c44ae3",
+      "md5": "9681a8cf63efc0a2e4612404bd61ef70",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factioncard.xml"
     },
@@ -1602,25 +1602,25 @@
     },
     {
       "path": "package/interfaces/factiondonatemoney.xml",
-      "md5": "fc492465e8b89f5298385f0db26fcc9b",
+      "md5": "c3e868aff223c33eb071543f025bec2f",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factiondonatemoney.xml"
     },
     {
       "path": "package/interfaces/factiondptapplist.xml",
-      "md5": "1fa936b61ca66e866357e02b5588173f",
+      "md5": "0a6951db724389c8817ab2e57f7cd218",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factiondptapplist.xml"
     },
     {
       "path": "package/interfaces/factiondptapply.xml",
-      "md5": "7ad02c8d20a5b5f90ae3532c8f4bce7b",
+      "md5": "7b043f0d8dadd592316ac8a5e68c3de9",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factiondptapply.xml"
     },
     {
       "path": "package/interfaces/factiondptapplycard.xml",
-      "md5": "0f9ad172abf8a9ebbd102e61e0f4d573",
+      "md5": "eeecff659801837bb92a4ec76e143772",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factiondptapplycard.xml"
     },
@@ -1632,7 +1632,7 @@
     },
     {
       "path": "package/interfaces/factionfrontpage.xml",
-      "md5": "3129e94a2df793e97d5c9b9891a90c98",
+      "md5": "701623c0ebb659fb4f044f44eae1a900",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionfrontpage.xml"
     },
@@ -1644,7 +1644,7 @@
     },
     {
       "path": "package/interfaces/factionhirelistprepare.xml",
-      "md5": "c588064226095e423bbfc5b7c4ba81ce",
+      "md5": "3b8fe7fd9059256c93d0a483952d9ada",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionhirelistprepare.xml"
     },
@@ -1692,7 +1692,7 @@
     },
     {
       "path": "package/interfaces/factioninvestigatelist.xml",
-      "md5": "2f3f8b5540a5c7bd4ace5783f14de3ad",
+      "md5": "9b9c94a91757240de803cc7e4404047a",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factioninvestigatelist.xml"
     },
@@ -1704,13 +1704,13 @@
     },
     {
       "path": "package/interfaces/factionjiachi.xml",
-      "md5": "0fdc27c2268460719da97d03a365f197",
+      "md5": "76ebe7fb4eb2ae0ad20cdd91c2800057",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionjiachi.xml"
     },
     {
       "path": "package/interfaces/factionjiachichoose.xml",
-      "md5": "51e7134c51d3ba7f1cab04ed16f12c37",
+      "md5": "2bde5fe7da65078bbe963e3ddb51d253",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionjiachichoose.xml"
     },
@@ -1722,7 +1722,7 @@
     },
     {
       "path": "package/interfaces/factionjiachiprompt.xml",
-      "md5": "adb21d3c1d62fc017d433f27852a1a08",
+      "md5": "e05ddb30a36e2c2ce0059c6816da9abc",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionjiachiprompt.xml"
     },
@@ -1734,37 +1734,37 @@
     },
     {
       "path": "package/interfaces/factionlevelup.xml",
-      "md5": "fe882192b6aae14fb9db064e4efea3d6",
+      "md5": "556dd6dace3d629facb3015410d328cf",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionlevelup.xml"
     },
     {
       "path": "package/interfaces/factionlist.xml",
-      "md5": "dbeb021a019abc4fdca622d4d302aadc",
+      "md5": "6d078564ec4088fc5588e8814f1bfc52",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionlist.xml"
     },
     {
       "path": "package/interfaces/factionmain.xml",
-      "md5": "08a9ba1d7eae698dc68bb97b7b435108",
+      "md5": "36bfd8136ea1f035b06c7137b78a551f",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionmain.xml"
     },
     {
       "path": "package/interfaces/factionmanagerscore.xml",
-      "md5": "7f050c58ea6dffe625a6115efffdc406",
+      "md5": "14717ada49116a2aeea30c02ac2b8198",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionmanagerscore.xml"
     },
     {
       "path": "package/interfaces/factionmember.xml",
-      "md5": "fee0ee5e1f3aa0813b8347825c9b2dc4",
+      "md5": "7a96b5d1c7c787fe2a17930f52748d8e",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionmember.xml"
     },
     {
       "path": "package/interfaces/factionmoneytask.xml",
-      "md5": "bf092917e2c4a132e37dde3c90e431c7",
+      "md5": "72ef8c0013975f8e54a2537261a93098",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionmoneytask.xml"
     },
@@ -1782,7 +1782,7 @@
     },
     {
       "path": "package/interfaces/factionmsgedit.xml",
-      "md5": "c34eb87cf9aed73b3436e441749bf90d",
+      "md5": "98b60fc99489aa16a604cd8f1f068f30",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionmsgedit.xml"
     },
@@ -1794,7 +1794,7 @@
     },
     {
       "path": "package/interfaces/factionmsgpuzzle.xml",
-      "md5": "c1956d12cff60fc1acb8491340083f60",
+      "md5": "adecd52b6d4b7b7e4772420df63f6b29",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionmsgpuzzle.xml"
     },
@@ -1806,19 +1806,19 @@
     },
     {
       "path": "package/interfaces/factionname.xml",
-      "md5": "18b7bb825f0a48ec1fc7a6a303172a3d",
+      "md5": "2a0e6a94155cf7f8f11db2a083521507",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionname.xml"
     },
     {
       "path": "package/interfaces/factionnewscontent.xml",
-      "md5": "93558fb2566bf07a70499b22c4c7033d",
+      "md5": "2d0f5bc72f9a5cc3c76a91e9fddf4e6d",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionnewscontent.xml"
     },
     {
       "path": "package/interfaces/factionnickname.xml",
-      "md5": "76601aae1f74dad25b3e057ad3e6e946",
+      "md5": "2ce5604a19fae404f4fdff405749b726",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionnickname.xml"
     },
@@ -1830,25 +1830,25 @@
     },
     {
       "path": "package/interfaces/factionpartystart.xml",
-      "md5": "fe1ee8973cf85dd377f16a640b9b7381",
+      "md5": "b181fbe5f360e4b9700d9115a063e2df",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionpartystart.xml"
     },
     {
       "path": "package/interfaces/factionpositionpurview.xml",
-      "md5": "15993a6f54eba3a0ebf9ca6e3993b3ca",
+      "md5": "13073d1b4a3b14145310abcfec22091c",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionpositionpurview.xml"
     },
     {
       "path": "package/interfaces/factionprotectset.xml",
-      "md5": "cc51e8f995e1b1970dd242e86eb232b9",
+      "md5": "2bf0a47d11345f883431a01b0fd82946",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionprotectset.xml"
     },
     {
       "path": "package/interfaces/factionquick.xml",
-      "md5": "b7b4a16e31d734d0be11c9b38643ff37",
+      "md5": "eeea3e19031ca9f785789170a47a2dff",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionquick.xml"
     },
@@ -1860,13 +1860,13 @@
     },
     {
       "path": "package/interfaces/factionrecommendpush.xml",
-      "md5": "55b049f2dcb90e669eaa814a4c2545aa",
+      "md5": "e8c3b7f07bfbfc424fdd5c8c258e30fe",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionrecommendpush.xml"
     },
     {
       "path": "package/interfaces/factionsalaryset.xml",
-      "md5": "23c6a106ec91abebf72e36bb42d72560",
+      "md5": "4fb9b5a08e99638ce3a3ab9a480c5a7a",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionsalaryset.xml"
     },
@@ -1902,13 +1902,13 @@
     },
     {
       "path": "package/interfaces/factionsetposition.xml",
-      "md5": "12f695fd82c42ee866fc1d234982ba2f",
+      "md5": "23b8955e74b35f4d7428ad3c5028cb07",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionsetposition.xml"
     },
     {
       "path": "package/interfaces/factionstatuspurview.xml",
-      "md5": "4a349e0e2ba078fca4144704cabad7e5",
+      "md5": "24a77afe5bb06604ffd96f0542c62412",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionstatuspurview.xml"
     },
@@ -1920,21 +1920,33 @@
     },
     {
       "path": "package/interfaces/factionstorageitem.xml",
-      "md5": "22f41ac957b3ed12660f7553610458dd",
+      "md5": "966fcef79a4fe76ab971e6e9b7bbea75",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionstorageitem.xml"
     },
     {
       "path": "package/interfaces/factiontaskbenefits.xml",
-      "md5": "f2c4a4ab11bcdfba02420402e949ff76",
+      "md5": "f57ef46b30b9f4c6b893e1d98ef1c62e",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factiontaskbenefits.xml"
     },
     {
+      "path": "package/interfaces/factiontaskbest.xml",
+      "md5": "c3e64bb8d73b764b83cff5328cfe330b",
+      "desc": "v16 window look: dark modern skin, thin separators, readable text.",
+      "url": "dl/package/interfaces/factiontaskbest.xml"
+    },
+    {
       "path": "package/interfaces/factiontaskguidesub.xml",
-      "md5": "d55b2f2d2bf887e43c9a90c7daa21676",
+      "md5": "fdf74dad51741558c0a698f2c35df9b3",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factiontaskguidesub.xml"
+    },
+    {
+      "path": "package/interfaces/factionterritory.xml",
+      "md5": "af7ef72c4909060af5c6ea6244c9d434",
+      "desc": "v16 window look: dark modern skin, thin separators, readable text.",
+      "url": "dl/package/interfaces/factionterritory.xml"
     },
     {
       "path": "package/interfaces/factionterritorychoosebase.xml",
@@ -1950,7 +1962,7 @@
     },
     {
       "path": "package/interfaces/factionterritorylist.xml",
-      "md5": "5ab92d7d778bc7be2df78d6142245234",
+      "md5": "c8ead4d32ad902206065b8ecbcea058e",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionterritorylist.xml"
     },
@@ -1962,19 +1974,19 @@
     },
     {
       "path": "package/interfaces/factionterritorymanage.xml",
-      "md5": "7b8378e37b5edf9661686fe4bc9c8aa3",
+      "md5": "71ed5a7ded35b34a7bcf7754c574abb6",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionterritorymanage.xml"
     },
     {
       "path": "package/interfaces/factionterritorysituation.xml",
-      "md5": "15c94d2e9ed0363bdbb60708fcc6c146",
+      "md5": "2e46fc866a654d9bc98c71259a6f4274",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionterritorysituation.xml"
     },
     {
       "path": "package/interfaces/factiontiguan.xml",
-      "md5": "60b8fabeee8b016d39f765f745797d4c",
+      "md5": "b4918ca778ee41e85c0abb1325b07a50",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factiontiguan.xml"
     },
@@ -1992,7 +2004,7 @@
     },
     {
       "path": "package/interfaces/factiontiguanprogress.xml",
-      "md5": "271a68748220cc29ea603eb3020cb2d1",
+      "md5": "8f5b0dd0375b25bd4fa9159c53fcdee9",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factiontiguanprogress.xml"
     },
@@ -2033,6 +2045,12 @@
       "url": "dl/package/interfaces/factionuniting.xml"
     },
     {
+      "path": "package/interfaces/factionwealth.xml",
+      "md5": "5d28632d59a243973f3c93e2f2ea52c3",
+      "desc": "v16 window look: dark modern skin, thin separators, readable text.",
+      "url": "dl/package/interfaces/factionwealth.xml"
+    },
+    {
       "path": "package/interfaces/factionxzcomplete.xml",
       "md5": "dd038e00010a681a4a41a86ef92c2aa0",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
@@ -2040,7 +2058,7 @@
     },
     {
       "path": "package/interfaces/factionxzresponse.xml",
-      "md5": "39220f0774161d67359486776b43b3a8",
+      "md5": "2e5184d71344c58c9ecc82ff69f98795",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/factionxzresponse.xml"
     },
@@ -2118,7 +2136,7 @@
     },
     {
       "path": "package/interfaces/fashioncoloration.xml",
-      "md5": "d51a4a0c4c20cabe00ac3f90397a2254",
+      "md5": "b319269c14005b4beb7e2944184c4528",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/fashioncoloration.xml"
     },
@@ -2136,13 +2154,13 @@
     },
     {
       "path": "package/interfaces/fashioncolorpurview.xml",
-      "md5": "747c1b722f5989503ab2b66ac066cd7c",
+      "md5": "f29e225b99579160d1a89ea91d56d030",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/fashioncolorpurview.xml"
     },
     {
       "path": "package/interfaces/fashiondraw.xml",
-      "md5": "c4a9679bc9e50d110d61f893677873a4",
+      "md5": "25b357470d817cbb86565737fdc2f0f7",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/fashiondraw.xml"
     },
@@ -2286,13 +2304,13 @@
     },
     {
       "path": "package/interfaces/friendframe.xml",
-      "md5": "b37db2632130891485183ec571d23330",
+      "md5": "f888e2b9dbfafe96181f223d9693edd7",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/friendframe.xml"
     },
     {
       "path": "package/interfaces/friendgroup.xml",
-      "md5": "3fbd2b2c163aab07df765750d754fc54",
+      "md5": "0d824df5ce167219298126c36af93262",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/friendgroup.xml"
     },
@@ -2304,7 +2322,7 @@
     },
     {
       "path": "package/interfaces/friendlist.xml",
-      "md5": "c8a80b074bbad54889349fc405cbcdba",
+      "md5": "83c3603d1e52f5c3e303bb852c826e95",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/friendlist.xml"
     },
@@ -2346,7 +2364,7 @@
     },
     {
       "path": "package/interfaces/gameui.stf",
-      "md5": "615e48bd1f105e778f36ea1f08b52049",
+      "md5": "87e0f4ff4f1e036d6d90eae06cd91899",
       "desc": "Text fix: the chat cooldown message now names the Alliance Channel instead of Dragon's Roar.",
       "packed": "zlib",
       "url": "dl/package/interfaces/gameui.stf.z"
@@ -2557,7 +2575,7 @@
     },
     {
       "path": "package/interfaces/groupchathistory.xml",
-      "md5": "26ab85b41c7a159b735d05d0532a435c",
+      "md5": "04ae03f5861cb917fa9115bdfd893f7e",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/groupchathistory.xml"
     },
@@ -4609,7 +4627,7 @@
     },
     {
       "path": "package/interfaces/setting_hotkeyslist.xml",
-      "md5": "6bbd6dbed29412e132f2fbe84d39ee41",
+      "md5": "9e5cd5dbe60b6057eb9c1a782dda24f3",
       "desc": "Settings > Key Bind list view: clearer column and button names.",
       "url": "dl/package/interfaces/setting_hotkeyslist.xml"
     },
@@ -4693,7 +4711,7 @@
     },
     {
       "path": "package/interfaces/shieldlist.xml",
-      "md5": "ef51a671789b62ae230c8ea1693713ec",
+      "md5": "f4414fc4ba2203048191e71a5eafc146",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/shieldlist.xml"
     },
@@ -4867,7 +4885,7 @@
     },
     {
       "path": "package/interfaces/skilldefineelite.xml",
-      "md5": "651eca211301632e03dde15c37fee3e6",
+      "md5": "0338b975acbd9c460308b4d52d10a0ac",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/skilldefineelite.xml"
     },
@@ -4933,7 +4951,7 @@
     },
     {
       "path": "package/interfaces/skillseq_edit.xml",
-      "md5": "fed5efebef4cc6f8b7d2bed3fb7ddf97",
+      "md5": "90f988b322c48d286997f4b0ffe47954",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/skillseq_edit.xml"
     },
@@ -5011,7 +5029,7 @@
     },
     {
       "path": "package/interfaces/skillsutra.xml",
-      "md5": "3046048b48bfaf1d790dc7cbba19970c",
+      "md5": "74bd579ea4a7b797414d2ba77213924a",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/skillsutra.xml"
     },
@@ -5526,6 +5544,12 @@
       "url": "dl/package/interfaces/template3.xml"
     },
     {
+      "path": "package/interfaces/templatefriend.xml",
+      "md5": "ad00fb5cf860dbdc1fcc878eae84bdb9",
+      "desc": "v16 window look: dark modern skin, thin separators, readable text.",
+      "url": "dl/package/interfaces/templatefriend.xml"
+    },
+    {
       "path": "package/interfaces/test.xml",
       "md5": "5838f79f723aab50f345038128945c5e",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
@@ -5551,7 +5575,7 @@
     },
     {
       "path": "package/interfaces/themaininterfacecard.xml",
-      "md5": "5a2ae972d027746eb5844d45a54a8999",
+      "md5": "5a46c4198500b03c7c52daa84332bc84",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/themaininterfacecard.xml"
     },
@@ -5701,13 +5725,13 @@
     },
     {
       "path": "package/interfaces/vipexplain.xml",
-      "md5": "8fe1dad7442fb8a626d1f3e344ae03d8",
+      "md5": "9d102ed3d0ad7e719ee8da8af95478cf",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/vipexplain.xml"
     },
     {
       "path": "package/interfaces/vippartcontent.xml",
-      "md5": "4c71354d5b2e3e738115facd676e30a6",
+      "md5": "21a7bb5d4a9fdcf90d4dd8f3b9e48f0f",
       "desc": "v15 window look: dark modern skin, cleaner layout and readable text.",
       "url": "dl/package/interfaces/vippartcontent.xml"
     },
@@ -6279,6 +6303,12 @@
       "url": "dl/package/surfaces/xajh/swc2/plus_x.tga"
     },
     {
+      "path": "package/surfaces/xajh/swc2/r/avatar_62.tga",
+      "md5": "377cf47e40b33be451581e7392d27392",
+      "desc": "v15 window look: button / tab / panel texture.",
+      "url": "dl/package/surfaces/xajh/swc2/r/avatar_62.tga"
+    },
+    {
       "path": "package/surfaces/xajh/swc2/r/btn_h_100x24.tga",
       "md5": "03152722dcb7090c6cc99d0091c306c2",
       "desc": "v15 window look: button / tab / panel texture.",
@@ -6307,6 +6337,18 @@
       "md5": "79712863eb3d1356ca67dc941004c1a7",
       "desc": "v15 window look: button / tab / panel texture.",
       "url": "dl/package/surfaces/xajh/swc2/r/btn_h_120x40.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/r/btn_h_18x18.tga",
+      "md5": "511a7f8389c2a2ddbd2fdcd30b2fe91e",
+      "desc": "v15 window look: button / tab / panel texture.",
+      "url": "dl/package/surfaces/xajh/swc2/r/btn_h_18x18.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/r/btn_h_220x20.tga",
+      "md5": "1a32a9dfc16578052fd996c3898bb760",
+      "desc": "v15 window look: button / tab / panel texture.",
+      "url": "dl/package/surfaces/xajh/swc2/r/btn_h_220x20.tga"
     },
     {
       "path": "package/surfaces/xajh/swc2/r/btn_h_40x24.tga",
@@ -6355,6 +6397,12 @@
       "md5": "67f4270e4800220bb8fd225aeb46d74e",
       "desc": "v15 window look: button / tab / panel texture.",
       "url": "dl/package/surfaces/xajh/swc2/r/btn_h_70x30.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/r/btn_h_72x22.tga",
+      "md5": "14e0d8242c070ab708d1f494fdffee9e",
+      "desc": "v15 window look: button / tab / panel texture.",
+      "url": "dl/package/surfaces/xajh/swc2/r/btn_h_72x22.tga"
     },
     {
       "path": "package/surfaces/xajh/swc2/r/btn_h_80x36.tga",
@@ -6417,6 +6465,18 @@
       "url": "dl/package/surfaces/xajh/swc2/r/btn_n_120x40.tga"
     },
     {
+      "path": "package/surfaces/xajh/swc2/r/btn_n_18x18.tga",
+      "md5": "db44f859e96bbfbf5a41cd314ee74a1f",
+      "desc": "v15 window look: button / tab / panel texture.",
+      "url": "dl/package/surfaces/xajh/swc2/r/btn_n_18x18.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/r/btn_n_220x20.tga",
+      "md5": "728608da35ad71cd75aafd0c95b8a607",
+      "desc": "v15 window look: button / tab / panel texture.",
+      "url": "dl/package/surfaces/xajh/swc2/r/btn_n_220x20.tga"
+    },
+    {
       "path": "package/surfaces/xajh/swc2/r/btn_n_40x24.tga",
       "md5": "70d595afe28975b9f1724692ed16d1b3",
       "desc": "v15 window look: button / tab / panel texture.",
@@ -6463,6 +6523,12 @@
       "md5": "0b9420afeae0fbe9a19889138fda8c10",
       "desc": "v15 window look: button / tab / panel texture.",
       "url": "dl/package/surfaces/xajh/swc2/r/btn_n_70x30.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/r/btn_n_72x22.tga",
+      "md5": "b9e39de5619757d6e13958d940a43658",
+      "desc": "v15 window look: button / tab / panel texture.",
+      "url": "dl/package/surfaces/xajh/swc2/r/btn_n_72x22.tga"
     },
     {
       "path": "package/surfaces/xajh/swc2/r/btn_n_80x36.tga",
@@ -6519,6 +6585,18 @@
       "url": "dl/package/surfaces/xajh/swc2/r/btn_s_120x40.tga"
     },
     {
+      "path": "package/surfaces/xajh/swc2/r/btn_s_18x18.tga",
+      "md5": "04e58d72b1f45f2fd96c37320bd429fa",
+      "desc": "v15 window look: button / tab / panel texture.",
+      "url": "dl/package/surfaces/xajh/swc2/r/btn_s_18x18.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/r/btn_s_220x20.tga",
+      "md5": "46c5304763878e771131bed80270be56",
+      "desc": "v15 window look: button / tab / panel texture.",
+      "url": "dl/package/surfaces/xajh/swc2/r/btn_s_220x20.tga"
+    },
+    {
       "path": "package/surfaces/xajh/swc2/r/btn_s_45x25.tga",
       "md5": "e7a03dc045deab20fc1577f92d9f9fdb",
       "desc": "v15 window look: button / tab / panel texture.",
@@ -6529,6 +6607,12 @@
       "md5": "7ce0fda83885d77b21b7078917d175b4",
       "desc": "v15 window look: button / tab / panel texture.",
       "url": "dl/package/surfaces/xajh/swc2/r/btn_s_70x30.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/r/btn_s_72x22.tga",
+      "md5": "22e9d94cff7b508d7ada6ac533a5bab1",
+      "desc": "v15 window look: button / tab / panel texture.",
+      "url": "dl/package/surfaces/xajh/swc2/r/btn_s_72x22.tga"
     },
     {
       "path": "package/surfaces/xajh/swc2/r/btn_s_80x36.tga",
@@ -6555,6 +6639,12 @@
       "url": "dl/package/surfaces/xajh/swc2/r/btn_s_95x22.tga"
     },
     {
+      "path": "package/surfaces/xajh/swc2/r/btn_x_18x18.tga",
+      "md5": "9611cf4d61f4efee319a13b91b03e033",
+      "desc": "v15 window look: button / tab / panel texture.",
+      "url": "dl/package/surfaces/xajh/swc2/r/btn_x_18x18.tga"
+    },
+    {
       "path": "package/surfaces/xajh/swc2/r/btn_x_40x24.tga",
       "md5": "4328e4c775944f602851e692f13af0f6",
       "desc": "v15 window look: button / tab / panel texture.",
@@ -6577,6 +6667,12 @@
       "md5": "677d296ce3343fa79641ea1b92fd1f2f",
       "desc": "v15 window look: button / tab / panel texture.",
       "url": "dl/package/surfaces/xajh/swc2/r/btn_x_95x22.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/r/fr_row_206x100.tga",
+      "md5": "418bf1302e22729958baac3ed17aced8",
+      "desc": "v15 window look: button / tab / panel texture.",
+      "url": "dl/package/surfaces/xajh/swc2/r/fr_row_206x100.tga"
     },
     {
       "path": "package/surfaces/xajh/swc2/r/menu_h_112x34.tga",
@@ -6655,6 +6751,18 @@
       "md5": "6023d31f48c5712d2abe907513658cd9",
       "desc": "v15 window look: button / tab / panel texture.",
       "url": "dl/package/surfaces/xajh/swc2/r/tab_h_108x30.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/r/tab_h_111x30.tga",
+      "md5": "c7f8b5770887d4e0d39ba0a20ed27fc7",
+      "desc": "v15 window look: button / tab / panel texture.",
+      "url": "dl/package/surfaces/xajh/swc2/r/tab_h_111x30.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/r/tab_h_121x24.tga",
+      "md5": "c74c178122ac5f28db83d27d52cc0d20",
+      "desc": "v15 window look: button / tab / panel texture.",
+      "url": "dl/package/surfaces/xajh/swc2/r/tab_h_121x24.tga"
     },
     {
       "path": "package/surfaces/xajh/swc2/r/tab_h_153x30.tga",
@@ -6945,6 +7053,18 @@
       "url": "dl/package/surfaces/xajh/swc2/r/tab_n_108x30.tga"
     },
     {
+      "path": "package/surfaces/xajh/swc2/r/tab_n_111x30.tga",
+      "md5": "16b666a96ee7cefe9d5af7b7057ec0e6",
+      "desc": "v15 window look: button / tab / panel texture.",
+      "url": "dl/package/surfaces/xajh/swc2/r/tab_n_111x30.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/r/tab_n_121x24.tga",
+      "md5": "813b67d661305e7da4920f5690605233",
+      "desc": "v15 window look: button / tab / panel texture.",
+      "url": "dl/package/surfaces/xajh/swc2/r/tab_n_121x24.tga"
+    },
+    {
       "path": "package/surfaces/xajh/swc2/r/tab_n_153x30.tga",
       "md5": "6764a585d0c764cbc30d1560150a9102",
       "desc": "v15 window look: button / tab / panel texture.",
@@ -7233,6 +7353,18 @@
       "url": "dl/package/surfaces/xajh/swc2/r/tab_s_108x30.tga"
     },
     {
+      "path": "package/surfaces/xajh/swc2/r/tab_s_111x30.tga",
+      "md5": "80d7b7ca31d9838592942410a1166cec",
+      "desc": "v15 window look: button / tab / panel texture.",
+      "url": "dl/package/surfaces/xajh/swc2/r/tab_s_111x30.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/r/tab_s_121x24.tga",
+      "md5": "0eab36b670786efa008f92c447b48d94",
+      "desc": "v15 window look: button / tab / panel texture.",
+      "url": "dl/package/surfaces/xajh/swc2/r/tab_s_121x24.tga"
+    },
+    {
       "path": "package/surfaces/xajh/swc2/r/tab_s_153x30.tga",
       "md5": "6fc00ff01a412fcc1ad13d25b0b0a78b",
       "desc": "v15 window look: button / tab / panel texture.",
@@ -7483,6 +7615,12 @@
       "md5": "4666c23c6da3f1d71624887e1945031e",
       "desc": "v15 window look: button / tab / panel texture.",
       "url": "dl/package/surfaces/xajh/swc2/r/tab_s_99x30.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/r/zebra_24x48.tga",
+      "md5": "74c9d85017bb4922e1773d7e99e06131",
+      "desc": "v15 window look: button / tab / panel texture.",
+      "url": "dl/package/surfaces/xajh/swc2/r/zebra_24x48.tga"
     },
     {
       "path": "package/surfaces/xajh/swc2/rad_off.tga",
