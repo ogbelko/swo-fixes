@@ -1,5 +1,25 @@
 # Swordsman Classic — Client Patch Notes
 
+## New in v15
+**New window look**
+- Nearly every window got the dark modern skin: panels, buttons, tabs, check boxes and close buttons all match, with readable text everywhere
+- Buttons are plain until you hover over them; tab and option pictures are drawn at their exact size, so the edges stay sharp
+- Reworked layouts: Projectile Box (gems on one line), Companion Info and its Detailed Info, Gear Upgrade (category tabs open and fold on click), Attack Protection, Team up (lists left-aligned), Hero Information, Chat Emoticon, Security Code and more
+
+**Bag and windows**
+- Extra bags, the vending stall and Gear Upgrade open docked to the left of the bag, lined up with its top edge
+- Key Binds open straight in List Mode
+- Private chat shows your friendship leaf and points with that friend
+
+**Instances and loot**
+- Mirage Cavern: optional walk down the entrance stairs (*Client Tweaks → Mirage Cavern*)
+- Cycle of the Six Realms: cards are turned for you, each pick is logged
+- Loot auto-roll (Need / Greed / Decline) is saved per character
+
+**Stability**
+- Fixed a crash when the game compiles a missing shader effect while loading
+- Fixed a crash when the Exit window could not be loaded
+
 ## New in v14
 **Runs today strip** (*Client Tweaks → Instances*)
 - Counts are saved in `userdata\RunsToday.txt` (one line per character), so they stay after closing the game; the file starts over every day at 08:00 server time
