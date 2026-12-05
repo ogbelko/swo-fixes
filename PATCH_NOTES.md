@@ -1,5 +1,17 @@
 # Swordsman Classic — Client Patch Notes
 
+## New in v18
+**Crash fix**
+- Fixed a crash after opening Gear Enhance → Refinement on some characters (the gear scan overwrote part of the new window code)
+
+**Desert Town**
+- At the end, one Extra Reward card your team has not opened is picked for you when your **bound** coins cover the cost; never uses tradable coins (*Client Tweaks → Instances*, on by default; each pick is logged in `userdata\ExtraAward.log`)
+
+**Windows**
+- No more always-lit gold buttons in any window (Enter Arena, Join Event, Local / Cross Server and 250 more): they light up on hover only
+- Guild List: readable guild names, dark info panel, header dividers lined up with the rows
+- Management List: dark list with a header bar, evenly spaced like the Rating List
+
 ## New in v17
 **Guild window**
 - Dark panels and light text on Guild Info, Members, Force and Alliance, plus their pop-ups (Application List, Rating List, Permissions, Force Structure, Alliance List, Guild Info card)
