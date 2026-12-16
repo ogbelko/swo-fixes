@@ -1,5 +1,26 @@
 # Swordsman Classic — Client Patch Notes
 
+## New in v19 (client version 11)
+**Needs client version 11.** The December 2026 game update replaced the game exe and every interface file, so all client tweaks were rebuilt for the new client. Do not apply v19 to an older client, and do not apply v18 or older to version 11.
+
+**Back in this version**
+- All Client Tweaks options (ESC → Settings → System → Client Tweaks, 32 switches) and the top-bar cogwheel (Quick Settings)
+- Combat and camera: Locked Target (also per key), skills follow the camera, Forced Move blocked on ALT, centred Action camera and aim marker, Tab ignore fix, zoom out further, Max Zoom, Zoom Speed
+- Interface: FPS + ping, faster ping updates, bar numbers, HP bars always visible, kill counter, quest list closed at login, Key Binds in List Mode, Gear Upgrade tabs fold, friendship leaf, chat keeps focus, bigger chat box, right-click Back on maps
+- Bag and stash: big bag views, pages and tabs, bag opens maximized, bag and stash search, free-slot counters, Alt + right-click opens a whole stack, docking of Gear Upgrade, Emperor's Bags and stalls
+- Gear and crafting: Gem Cleanser, Sycee cost window, Multi Disassembly, Gem Auto-Combine, Auto Refine, Auto-Reforge, Crafter's Pill, wider crafting window
+- Mail, loot, EXP: Mail Get All, system mail auto-claim, loot auto-roll and Decline, EXP time warning, World Energy rate and auto-use
+- Instances: Hall of Heroes skip, Mirage arrows and stairs, Six Realms, Desert Town cutscenes and Extra Reward, runs strip
+- Graphics and start-up: System tab layout, Display Mode / Borderless, Night only, Day only, Minimal Mode and Minimal Settings, Compatibility mode, higher FPS cap, background FPS limit, short logo screen, skip server list, Minimal Mode fog
+- Crash fixes: leaving instances, missing shader, Exit window, Refinement
+
+**Changed**
+- Name labels: one Quick Settings option, "swords icon only": shows the red / blue swords and hides player names
+
+**Removed**
+- The full window reskin (the new client's own windows are used), Sycee Marketplace search, Rare Animal Island boss tooltips, Jade Sung boss names, Alliance Channel name, bigger world map, maps zoomed out, smaller map labels, Forced Move key
+
+
 ## New in v18
 **Crash fix**
 - Fixed a crash after opening Gear Enhance → Refinement on some characters (the gear scan overwrote part of the new window code)

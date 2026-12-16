@@ -3,7 +3,8 @@
 Client fixes for **Swordsman Classic**, installed with the **Apply Fix** button in the Swordsman Online client (`swo.exe`).
 
 - `fix/fix.json` lists each file: where it goes in the game, where to download it, and its MD5.
-- `fix/dl/` holds the download copies (big ones zlib-compressed as `.z`, unpacked by the client).
+- `fix/files/` holds the download copies (big ones zlib-compressed as `.z`, unpacked by the client).
+  Since Fix v19 the fix is for **client version 11** only; the old `fix/dl/` copies (Fix v18 and older) are no longer used.
   Paths follow the game's `element` folder: `package/<name>/...` is written *inside* `package/<name>.pck`, everything else is a normal file.
 - `PATCH_NOTES.md` describes what the fix changes.
 
@@ -20,7 +21,7 @@ https://github.com/ogbelko/swo-fixes/blob/main/fix/fix.json
    Optional: a `descriptions.json` in the source folder (`{"bin/xajh.exe": "what it changes", ...}`)
    adds a short description to each file. The client shows it in the Apply Fix window, where
    players tick which files to install.
-2. Run `python make_fix.py source fix "Swordsman Classic client fixes"`. It rewrites `fix/fix.json` and `fix/dl/` and bumps the version.
+2. Run `python make_fix.py source fix "Swordsman Classic client fixes"`. It rewrites `fix/fix.json` and its download folder and bumps the version. (Fix v19 was built with `build_fix19.py` and uses `fix/files/`.)
 3. Upload the `fix` folder to this repo again.
 
 Players press **Apply Fix** again. Only files that changed get downloaded.
