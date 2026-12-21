@@ -1,11 +1,11 @@
 {
   "name": "Swordsman Classic client fixes",
-  "version": 19,
+  "version": 20,
   "files": [
     {
       "path": "bin/xajh.exe",
-      "md5": "ddfa7eb3195b34c6196e7a83ced6108e",
-      "desc": "Game exe for client version 11 with all code changes and the Client Tweaks window (ESC > Settings > System > Client Tweaks). Needs client version 11; do not use on older clients.",
+      "md5": "a83c76263a5dc88ffd6d63d2cd76177d",
+      "desc": "Game exe for client version 13 with all code changes and the Client Tweaks window (ESC > Settings > System > Client Tweaks). Needs client version 13; do not use on older clients.",
       "packed": "zlib",
       "url": "files/bin/xajh.exe.z"
     },
@@ -24,25 +24,25 @@
     {
       "path": "package/interfaces/autoplayrecover.xml",
       "md5": "cfbb3fbd2349e07a983c23a116a5aa02",
-      "desc": "Client tweaks (client version 11): edited autoplayrecover.xml.",
+      "desc": "Client tweaks (client version 13): edited autoplayrecover.xml.",
       "url": "files/package/interfaces/autoplayrecover.xml"
     },
     {
       "path": "package/interfaces/chatinfo.xml",
       "md5": "c0487381d23ea3e170687a05e8e16b45",
-      "desc": "Client tweaks (client version 11): edited chatinfo.xml.",
+      "desc": "Client tweaks (client version 13): edited chatinfo.xml.",
       "url": "files/package/interfaces/chatinfo.xml"
     },
     {
       "path": "package/interfaces/client_tweaks_settings.xml",
       "md5": "56a679c2bc98c5a70e77c2a8d83c4106",
-      "desc": "Client tweaks (client version 11): edited client_tweaks_settings.xml.",
+      "desc": "Client tweaks (client version 13): edited client_tweaks_settings.xml.",
       "url": "files/package/interfaces/client_tweaks_settings.xml"
     },
     {
       "path": "package/interfaces/doubleexp.xml",
       "md5": "06ef9157201556b373a06bce2c284fc5",
-      "desc": "Client tweaks (client version 11): edited doubleexp.xml.",
+      "desc": "Client tweaks (client version 13): edited doubleexp.xml.",
       "url": "files/package/interfaces/doubleexp.xml"
     },
     {
@@ -54,13 +54,13 @@
     {
       "path": "package/interfaces/facebookprompt.xml",
       "md5": "8e1953a992af459417223d0d3cbc1f96",
-      "desc": "Client tweaks (client version 11): edited facebookprompt.xml.",
+      "desc": "Client tweaks (client version 13): edited facebookprompt.xml.",
       "url": "files/package/interfaces/facebookprompt.xml"
     },
     {
       "path": "package/interfaces/gameui.dcf",
-      "md5": "4bad8e0c4b8d1d1cbb507df9166c62c4",
-      "desc": "Client tweaks (client version 11): edited gameui.dcf.",
+      "md5": "05e7fda0ebb3e4a5bd2d502956186c0d",
+      "desc": "Client tweaks (client version 13): edited gameui.dcf.",
       "url": "files/package/interfaces/gameui.dcf"
     },
     {
@@ -90,31 +90,31 @@
     {
       "path": "package/interfaces/groupchat.xml",
       "md5": "29cdfc7916589db5750f3d10b0100cea",
-      "desc": "Client tweaks (client version 11): edited groupchat.xml.",
+      "desc": "Client tweaks (client version 13): edited groupchat.xml.",
       "url": "files/package/interfaces/groupchat.xml"
     },
     {
       "path": "package/interfaces/inventory.xml",
       "md5": "964d6725548df162abe3f66a6e909da7",
-      "desc": "Client tweaks (client version 11): edited inventory.xml.",
+      "desc": "Client tweaks (client version 13): edited inventory.xml.",
       "url": "files/package/interfaces/inventory.xml"
     },
     {
       "path": "package/interfaces/inventoryextra1.xml",
       "md5": "eedb6627693636bf2edc0ea774fd0c8e",
-      "desc": "Client tweaks (client version 11): edited inventoryextra1.xml.",
+      "desc": "Client tweaks (client version 13): edited inventoryextra1.xml.",
       "url": "files/package/interfaces/inventoryextra1.xml"
     },
     {
       "path": "package/interfaces/inventoryextra2.xml",
       "md5": "62e8e080ba53f8fbd2447e7a9bb9d48f",
-      "desc": "Client tweaks (client version 11): edited inventoryextra2.xml.",
+      "desc": "Client tweaks (client version 13): edited inventoryextra2.xml.",
       "url": "files/package/interfaces/inventoryextra2.xml"
     },
     {
       "path": "package/interfaces/inventorymax.xml",
       "md5": "b233ad480b8743244eb5a773798e14c3",
-      "desc": "Client tweaks (client version 11): edited inventorymax.xml.",
+      "desc": "Client tweaks (client version 13): edited inventorymax.xml.",
       "url": "files/package/interfaces/inventorymax.xml"
     },
     {
@@ -126,19 +126,19 @@
     {
       "path": "package/interfaces/maillist.xml",
       "md5": "76b1e47ceb406524d008ebc4e7150bf8",
-      "desc": "Client tweaks (client version 11): edited maillist.xml.",
+      "desc": "Client tweaks (client version 13): edited maillist.xml.",
       "url": "files/package/interfaces/maillist.xml"
     },
     {
       "path": "package/interfaces/maininfoframe.xml",
       "md5": "264e68f04fffe1b41f6f6acfb4952174",
-      "desc": "Client tweaks (client version 11): edited maininfoframe.xml.",
+      "desc": "Client tweaks (client version 13): edited maininfoframe.xml.",
       "url": "files/package/interfaces/maininfoframe.xml"
     },
     {
       "path": "package/interfaces/maininfoleft.xml",
-      "md5": "eee4d3dcafa51c06750e3a7aa61b275d",
-      "desc": "Client tweaks (client version 11): edited maininfoleft.xml.",
+      "md5": "2a465565ca7ba18f0a75d56c92aff2c4",
+      "desc": "Client tweaks (client version 13): edited maininfoleft.xml.",
       "url": "files/package/interfaces/maininfoleft.xml"
     },
     {
@@ -150,7 +150,7 @@
     {
       "path": "package/interfaces/producemake.xml",
       "md5": "78a5ccb41d14eeb66587c5bf8b86abd1",
-      "desc": "Client tweaks (client version 11): edited producemake.xml.",
+      "desc": "Client tweaks (client version 13): edited producemake.xml.",
       "url": "files/package/interfaces/producemake.xml"
     },
     {
@@ -180,43 +180,49 @@
     {
       "path": "package/interfaces/setting_fightoperation.xml",
       "md5": "d4e44920fc399d17dd354b91d6009773",
-      "desc": "Client tweaks (client version 11): edited setting_fightoperation.xml.",
+      "desc": "Client tweaks (client version 13): edited setting_fightoperation.xml.",
       "url": "files/package/interfaces/setting_fightoperation.xml"
     },
     {
       "path": "package/interfaces/setting_game.xml",
       "md5": "baf06a6e09d3afd1ea35b73b7bf156cc",
-      "desc": "Client tweaks (client version 11): edited setting_game.xml.",
+      "desc": "Client tweaks (client version 13): edited setting_game.xml.",
       "url": "files/package/interfaces/setting_game.xml"
     },
     {
       "path": "package/interfaces/setting_hotkeys.xml",
       "md5": "336144ad377bd047f52987a9cd348e80",
-      "desc": "Client tweaks (client version 11): edited setting_hotkeys.xml.",
+      "desc": "Client tweaks (client version 13): edited setting_hotkeys.xml.",
       "url": "files/package/interfaces/setting_hotkeys.xml"
     },
     {
       "path": "package/interfaces/setting_system.xml",
       "md5": "2f6bc9b7c4d038b3d3605edddef864d4",
-      "desc": "Client tweaks (client version 11): edited setting_system.xml.",
+      "desc": "Client tweaks (client version 13): edited setting_system.xml.",
       "url": "files/package/interfaces/setting_system.xml"
     },
     {
       "path": "package/interfaces/storage.xml",
       "md5": "37a97ddfe86223d829fc179fa8c737ef",
-      "desc": "Client tweaks (client version 11): edited storage.xml.",
+      "desc": "Client tweaks (client version 13): edited storage.xml.",
       "url": "files/package/interfaces/storage.xml"
     },
     {
       "path": "package/interfaces/swc_quick.xml",
       "md5": "2ac5cc05abed6e2503c6bb9ccfea9428",
-      "desc": "Client tweaks (client version 11): edited swc_quick.xml.",
+      "desc": "Client tweaks (client version 13): edited swc_quick.xml.",
       "url": "files/package/interfaces/swc_quick.xml"
+    },
+    {
+      "path": "package/interfaces/swc_topbar.xml",
+      "md5": "cc4a5a40ff179efb8fc3a46fc9eeed8c",
+      "desc": "Client tweaks (client version 13): edited swc_topbar.xml.",
+      "url": "files/package/interfaces/swc_topbar.xml"
     },
     {
       "path": "package/script/instance_client.lua",
       "md5": "d7b82663e63e965a6ff4f1db90a35e46",
-      "desc": "Client tweaks (client version 11): edited instance_client.lua.",
+      "desc": "Client tweaks (client version 13): edited instance_client.lua.",
       "packed": "zlib",
       "url": "files/package/script/instance_client.lua.z"
     },
@@ -240,8 +246,8 @@
     },
     {
       "path": "package/script/interfaces/gameui.lua",
-      "md5": "4b2eaf8c7057dc241987013a0d8290aa",
-      "desc": "Client tweaks (client version 11): edited interfaces/gameui.lua.",
+      "md5": "79e72abc6b2e0a94acb08163ebd67c5e",
+      "desc": "Client tweaks (client version 13): edited interfaces/gameui.lua.",
       "packed": "zlib",
       "url": "files/package/script/interfaces/gameui.lua.z"
     },
@@ -310,6 +316,12 @@
       "md5": "231708b445832f978944777d78f3b20e",
       "desc": "Client tweaks script: swc_quick.lua.",
       "url": "files/package/script/interfaces/swc_quick.lua"
+    },
+    {
+      "path": "package/script/interfaces/swc_topbar.lua",
+      "md5": "8a27424b11c9777f0b4c30fdb49c7856",
+      "desc": "Client tweaks (client version 13): edited interfaces/swc_topbar.lua.",
+      "url": "files/package/script/interfaces/swc_topbar.lua"
     },
     {
       "path": "package/surfaces/xajh/swc/小按钮_不可用.tga",

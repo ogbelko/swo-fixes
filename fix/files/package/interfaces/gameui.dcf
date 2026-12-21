@@ -1167,3 +1167,4 @@ KillCount.xml					-1			-2			1				Win_KillCount
 swc_quick.xml -1 -1 0 Win_SwcQuick
 exp_replacement_warning.xml 0 0 0 Win_EXPReplacementWarning
 minimal_custom.xml -1 -1 0 Win_MinimalCustom
+swc_topbar.xml -1 -1 0 Win_SwcTopBar

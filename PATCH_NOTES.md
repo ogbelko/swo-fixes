@@ -1,5 +1,21 @@
 # Swordsman Classic — Client Patch Notes
 
+## New in v20 (client version 13)
+**For client version 13** (the 19 December 2026 update). The update did not undo any of the fix files, so v20 is v19 plus the fixes below.
+
+**Fixed**
+- Top-left cogwheel (Quick Settings) is back on top of the other windows and can be clicked again
+- Chat keeps its focus when you get hit while typing
+- Gem Cleanser lists every gem on your gear again, including the new Premium gems (the list was cut off after the first gem)
+- Multi Disassembly sees all your items again (same cause)
+- Effects distance in the graphics options takes effect again
+- Auto-Reforge on Legendary and Celestial gear: the "At least" box follows the number of ticked stats (an empty box or 0 means all of them), so rolling no longer refuses to start; if the item already has the stats, the status line says so
+
+**New**
+- Auto-Reforge on Mortal Gear (Gear Upgrade → Mortal Gear → Refine): tick the stats you want and press Start; it never uses the Revert option and follows your Notes / Coins choice
+- Skills out of range: with **Close In** turned off (Settings → Combat, per skill column), a skill on a target the client thinks is too far is cast anyway, as in Action mode; the server still decides whether it hits. With Close In on, your character walks into range first as before
+- `userdata\Reroll.log` (each Auto-Reforge start and stop) and `userdata\GemCleanser.log` (what the Gem Cleanser sees, once per session) for bug reports
+
 ## New in v19 (client version 11)
 **Needs client version 11.** The December 2026 game update replaced the game exe and every interface file, so all client tweaks were rebuilt for the new client. Do not apply v19 to an older client, and do not apply v18 or older to version 11.
 
