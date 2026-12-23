@@ -1,5 +1,15 @@
 # Swordsman Classic — Client Patch Notes
 
+## New in v23 (client version 16)
+**Combat**
+- Action mode: while the crosshair is on screen, left click attacks without selecting players, monsters or yourself; your current target stays. Pick targets with Tab. With the mouse cursor free, clicking selects as usual (*Client Tweaks → Combat → Left click doesn't select*, on by default)
+- Self-Cultivation: "Auto-Use Skills" works only while Self-Cultivation is running, so it no longer fires skills while you play yourself (*Client Tweaks → Combat → Auto-Use Skills only in cultivation*, on by default)
+
+**Windows**
+- FPS, ping and the cogwheel stay in front when you click the top bar
+- Skill Runes: smaller tabs, the currency box is inside the window, and its text is corrected to "Use unbound currency" (ticked = unbound coins, as the game always did)
+- Cards: long attribute names, the unlock level, Card Inventory and Inscription no longer run into each other; Card Bag capacity and Card Combine fit
+
 ## New in v22 (client version 16)
 **Needs client version 16** (the 23 December 2026 update).
 

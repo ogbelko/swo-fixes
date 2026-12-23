@@ -1,10 +1,10 @@
 {
   "name": "Swordsman Classic client fixes",
-  "version": 22,
+  "version": 23,
   "files": [
     {
       "path": "bin/xajh.exe",
-      "md5": "11be7725bdd51ffa05009bf2304f1df0",
+      "md5": "c9e751b55e8d8d85328ef1fe43772b60",
       "desc": "Game exe for client version 16 with all code changes and the Client Tweaks window (ESC > Settings > System > Client Tweaks). Needs client version 16 and the interface files of this fix.",
       "packed": "zlib",
       "url": "files/bin/xajh.exe.z"
@@ -269,7 +269,7 @@
     },
     {
       "path": "package/interfaces/autoplayskill.xml",
-      "md5": "150f3a8aad070232380e238d3147ebf1",
+      "md5": "fd9d41f0c4af3530270862f1470256c7",
       "desc": "Dark skin: autoplayskill.xml.",
       "url": "files/package/interfaces/autoplayskill.xml"
     },
@@ -755,7 +755,7 @@
     },
     {
       "path": "package/interfaces/cardpackage.xml",
-      "md5": "b556c3a6d469f64033ea8851b5a57c12",
+      "md5": "3cbf4021647411059815bdcbe6986eeb",
       "desc": "Dark skin: cardpackage.xml.",
       "url": "files/package/interfaces/cardpackage.xml"
     },
@@ -947,7 +947,7 @@
     },
     {
       "path": "package/interfaces/client_tweaks_settings.xml",
-      "md5": "fb7f1701636ba4502210b72dd45ab737",
+      "md5": "d11e55f46eb42ccd370e95ea5b2021b6",
       "desc": "Client tweaks (client version 16): edited client_tweaks_settings.xml.",
       "url": "files/package/interfaces/client_tweaks_settings.xml"
     },
@@ -1307,7 +1307,7 @@
     },
     {
       "path": "package/interfaces/equipserv_animaextract.xml",
-      "md5": "a3b471302acb1b9c07f6636bd1bbc5f1",
+      "md5": "c7e6baee8aa55a03800bf9a4dc89dd3e",
       "desc": "Dark skin: equipserv_animaextract.xml.",
       "url": "files/package/interfaces/equipserv_animaextract.xml"
     },
@@ -2422,6 +2422,13 @@
       "url": "files/package/interfaces/gameui.dcf"
     },
     {
+      "path": "package/interfaces/gameui.stf",
+      "md5": "e254a400e977aaa3e86d72c337e57b7c",
+      "desc": "Game texts: shorter \"Unlock Lv\" text for the Cards window.",
+      "packed": "zlib",
+      "url": "files/package/interfaces/gameui.stf.z"
+    },
+    {
       "path": "package/interfaces/gear_split.xml",
       "md5": "14290bda108bc5b0fd91204369190e09",
       "desc": "Client tweaks window: gear_split.xml.",
@@ -3239,15 +3246,27 @@
     },
     {
       "path": "package/interfaces/maininfoframe.xml",
-      "md5": "264e68f04fffe1b41f6f6acfb4952174",
+      "md5": "aea96cb521eb7ad7cc21d03409f61ea1",
       "desc": "Client tweaks (client version 16): edited maininfoframe.xml.",
       "url": "files/package/interfaces/maininfoframe.xml"
     },
     {
       "path": "package/interfaces/maininfoleft.xml",
-      "md5": "6fb2afdf2d19111a05d4f9610984b628",
+      "md5": "3837f417581bd56ffd51ff978a05e744",
       "desc": "Client tweaks (client version 16): edited maininfoleft.xml.",
       "url": "files/package/interfaces/maininfoleft.xml"
+    },
+    {
+      "path": "package/interfaces/maininfomiddle.xml",
+      "md5": "468d5d4366f8511e92f0bd11f2ad296c",
+      "desc": "Dark skin: maininfomiddle.xml.",
+      "url": "files/package/interfaces/maininfomiddle.xml"
+    },
+    {
+      "path": "package/interfaces/maininforight.xml",
+      "md5": "5ac677f1a97b096cbd93cf8c98bcb83f",
+      "desc": "Dark skin: maininforight.xml.",
+      "url": "files/package/interfaces/maininforight.xml"
     },
     {
       "path": "package/interfaces/mapmsg.xml",
@@ -5543,7 +5562,7 @@
     },
     {
       "path": "package/interfaces/themaininterfacecard.xml",
-      "md5": "1faddfaf9efb2d6646fe50d468b309a2",
+      "md5": "a9759c8f79dbc3d196e5e4b9be8724bd",
       "desc": "Dark skin: themaininterfacecard.xml.",
       "url": "files/package/interfaces/themaininterfacecard.xml"
     },
@@ -5862,7 +5881,7 @@
     },
     {
       "path": "package/script/interfaces/gameui.lua",
-      "md5": "f2e5e46f83629c51ee3aa179c0bbc4c4",
+      "md5": "e2115fca167e7af4d9bc9fcd9af4c2ae",
       "desc": "Client tweaks (client version 16): edited interfaces/gameui.lua.",
       "packed": "zlib",
       "url": "files/package/script/interfaces/gameui.lua.z"
