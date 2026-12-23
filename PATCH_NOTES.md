@@ -1,5 +1,25 @@
 # Swordsman Classic — Client Patch Notes
 
+## New in v21 (client version 15)
+**Needs client version 15** (the late December 2026 update). That update replaced some of the fix files; v21 puts them back and adds the following.
+
+**Combat**
+- Tab picks the enemy closest to your mouse cursor, or closest to the aim marker in Action mode. Hold Tab to move the red box, release to target the marked character
+- Tab keeps your target: skills no longer switch it. Press Tab again, click someone else or press Esc to change it
+- Poison and fire debuffs on you are shown as icons to the right of the bars around your character, with the seconds left and the stacks
+- Crosshair position: two sliders move the Action mode aim marker left / right and up / down; skills, hover and Tab aim at the new place
+- "Cast skills out of range" is now a switch and is off by default. Turn it on if you want the v20 behaviour back
+- All of these are in *Client Tweaks → Combat* and *Crosshair*; the other switches are on by default
+
+**Combat settings safeguard**
+- If the game resets your combat settings (Normal / Quick / Action mode and their options) at login, your last ones are put back. A copy per character is kept in `userdata\CombatSettings.txt`
+
+**Dark windows**
+- The dark window skin is back and covers the windows of the new client, including the new tool windows. Buttons light up on hover only
+
+**Crash fix**
+- Fixed a crash right after entering the world when a friend was added before the friend list had loaded
+
 ## New in v20 (client version 13)
 **For client version 13** (the 19 December 2026 update). The update did not undo any of the fix files, so v20 is v19 plus the fixes below.
 
