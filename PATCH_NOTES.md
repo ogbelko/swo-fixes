@@ -1,5 +1,11 @@
 # Swordsman Classic — Client Patch Notes
 
+## New in v22 (client version 16)
+**Needs client version 16** (the 23 December 2026 update).
+
+- The Self-Cultivation, Battlefield and School Arts windows, which the update replaced, have the dark look again and keep the update's new texts
+- Auto Refine knows the four bigger Refinement Stones the update added to Gear Refinement (300, 400, 500 and 600 EXP). They start unticked, so they are only used when you tick them
+
 ## New in v21 (client version 15)
 **Needs client version 15** (the late December 2026 update). That update replaced some of the fix files; v21 puts them back and adds the following.
 
