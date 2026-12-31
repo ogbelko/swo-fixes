@@ -1,5 +1,43 @@
 # Swordsman Classic — Client Patch Notes
 
+## New in v24 (client version 18)
+**Needs client version 18** (the 31 December 2026 update). Do not apply it to an older client, and do not apply v23 or older to version 18: they would put older versions of some windows back.
+
+**Crash fixes**
+- Loading a map or a model no longer crashes the game when a shader ends up in memory above 2 GB (the most common crash in the logs we have)
+- The Capture the Flag ranking list no longer crashes when the server sends more than 13 rows for a page
+
+**Combat**
+- The distance to your target is shown next to its health bar
+- Locked Target works at once in Action mode: skills on that setting are cast at the target without the range circle
+- Manual Cast: hold the Basic Skill key to keep attacking
+- With the mouse cursor free, a right click no longer selects enemies
+- Attackers don't become your target (*off by default*)
+- An Action mode button on the screen; drag it where you want it
+- Your control scheme comes back after Self-Cultivation, and your combat settings are put back when the game resets them
+- Self-Cultivation starts without the "Xia Mode" question
+- "Cannot do this while in combat" is shown as text on the screen, not as a window you have to close
+
+The combat options are in *ESC → Settings → System → Client Tweaks → Combat*, on by default unless noted.
+
+**Names and icons**
+- With the swords option in Quick Settings, names stay visible next to the swords. Party members get a green icon and the party leader a crown; blue is for the rest of your guild
+- "Show NPC Health" and "Show Players Health" are two separate choices
+- No more name box at the cursor over monsters, NPCs, pets and players
+
+**Quick Settings (top-left cogwheel)**
+- Gear repair: uses a Toolkit from your bag when a worn piece drops to the percentage you set (*off by default*)
+- Player Kills can be dragged and has a see-through background
+
+**Windows**
+- The pet skill Track opens a bigger window with the tabs Tracked and Foe: save names, track them with one click, post the coordinates in chat or walk there
+- Codex skills are open from the login on, above the right quick slots, and show the keys you really set
+- Item links in chat can be clicked for as long as you can see them
+- Right click on a chat message copies it
+- The Character Stuck / Report window is simpler, and texts in the Divination window no longer overlap
+- The Gameplay settings tab is lined up
+- The dark look is back on the 18 windows the last updates replaced, with their new texts, and 22 windows got it for the first time
+
 ## New in v23 (client version 16)
 **Combat**
 - Action mode: while the crosshair is on screen, left click attacks without selecting players, monsters or yourself; your current target stays. Pick targets with Tab. With the mouse cursor free, clicking selects as usual (*Client Tweaks → Combat → Left click doesn't select*, on by default)

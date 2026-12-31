@@ -1,11 +1,11 @@
 {
   "name": "Swordsman Classic client fixes",
-  "version": 23,
+  "version": 24,
   "files": [
     {
       "path": "bin/xajh.exe",
-      "md5": "c9e751b55e8d8d85328ef1fe43772b60",
-      "desc": "Game exe for client version 16 with all code changes and the Client Tweaks window (ESC > Settings > System > Client Tweaks). Needs client version 16 and the interface files of this fix.",
+      "md5": "1a3023b976f1ab271a4cd1b03b343fc6",
+      "desc": "Game exe for client version 18 with all code changes and the Client Tweaks window (ESC > Settings > System > Client Tweaks). Needs client version 18 and the interface files of this fix.",
       "packed": "zlib",
       "url": "files/bin/xajh.exe.z"
     },
@@ -161,7 +161,7 @@
     },
     {
       "path": "package/interfaces/arrangeteamsip.xml",
-      "md5": "4b55d839287c7b3766635bbfdf3b557d",
+      "md5": "f59ddffa4cc61fa42af23e880a63d72c",
       "desc": "Dark skin: arrangeteamsip.xml.",
       "url": "files/package/interfaces/arrangeteamsip.xml"
     },
@@ -258,7 +258,7 @@
     {
       "path": "package/interfaces/autoplayrecover.xml",
       "md5": "6641f78aa4e19850622cca9a0c6fe223",
-      "desc": "Client tweaks (client version 16): edited autoplayrecover.xml.",
+      "desc": "Client tweaks (client version 18): edited autoplayrecover.xml.",
       "url": "files/package/interfaces/autoplayrecover.xml"
     },
     {
@@ -320,6 +320,12 @@
       "md5": "173c1021f87ebc2a543e57ac5b1a18d4",
       "desc": "Dark skin: badgeinfoothers.xml.",
       "url": "files/package/interfaces/badgeinfoothers.xml"
+    },
+    {
+      "path": "package/interfaces/badgenew.xml",
+      "md5": "63ab44519b4ac8144f5bfa7fc8f2f65e",
+      "desc": "Dark skin: badgenew.xml.",
+      "url": "files/package/interfaces/badgenew.xml"
     },
     {
       "path": "package/interfaces/badgeothers.xml",
@@ -924,7 +930,7 @@
     {
       "path": "package/interfaces/chatinfo.xml",
       "md5": "c0487381d23ea3e170687a05e8e16b45",
-      "desc": "Client tweaks (client version 16): edited chatinfo.xml.",
+      "desc": "Client tweaks (client version 18): edited chatinfo.xml.",
       "url": "files/package/interfaces/chatinfo.xml"
     },
     {
@@ -947,8 +953,8 @@
     },
     {
       "path": "package/interfaces/client_tweaks_settings.xml",
-      "md5": "d11e55f46eb42ccd370e95ea5b2021b6",
-      "desc": "Client tweaks (client version 16): edited client_tweaks_settings.xml.",
+      "md5": "0f3b03df27618890f89b066c73ee5a4f",
+      "desc": "Client tweaks (client version 18): edited client_tweaks_settings.xml.",
       "url": "files/package/interfaces/client_tweaks_settings.xml"
     },
     {
@@ -1182,7 +1188,7 @@
     {
       "path": "package/interfaces/doubleexp.xml",
       "md5": "d61d36318174992c7b64cbbd97cbea4f",
-      "desc": "Client tweaks (client version 16): edited doubleexp.xml.",
+      "desc": "Client tweaks (client version 18): edited doubleexp.xml.",
       "url": "files/package/interfaces/doubleexp.xml"
     },
     {
@@ -1518,7 +1524,7 @@
     {
       "path": "package/interfaces/facebookprompt.xml",
       "md5": "4c8f9f521e9f812501d8820f56b310d7",
-      "desc": "Client tweaks (client version 16): edited facebookprompt.xml.",
+      "desc": "Client tweaks (client version 18): edited facebookprompt.xml.",
       "url": "files/package/interfaces/facebookprompt.xml"
     },
     {
@@ -1655,7 +1661,7 @@
     },
     {
       "path": "package/interfaces/factioncropadmin.xml",
-      "md5": "26dd1a37b6376af3aa49e9b95aa783ae",
+      "md5": "88f38760855b2a898cbc95dcdac2f076",
       "desc": "Dark skin: factioncropadmin.xml.",
       "url": "files/package/interfaces/factioncropadmin.xml"
     },
@@ -1919,7 +1925,7 @@
     },
     {
       "path": "package/interfaces/factionmsggate.xml",
-      "md5": "5ec4bc06f0e56036e200ecafdd9565c5",
+      "md5": "3f2ddf770d4946ce44b8cd536a604b22",
       "desc": "Dark skin: factionmsggate.xml.",
       "url": "files/package/interfaces/factionmsggate.xml"
     },
@@ -2201,7 +2207,7 @@
     },
     {
       "path": "package/interfaces/factorycollectlist.xml",
-      "md5": "82195153e6addb72517ef947dc377c78",
+      "md5": "a0711fab97747e0199eebe3f2bb32114",
       "desc": "Dark skin: factorycollectlist.xml.",
       "url": "files/package/interfaces/factorycollectlist.xml"
     },
@@ -2213,13 +2219,13 @@
     },
     {
       "path": "package/interfaces/factorycollectshow.xml",
-      "md5": "ef860e36a204015401b8026d0d4a7fdb",
+      "md5": "e8e0fb74d425689daf0e40a0e809f0e5",
       "desc": "Dark skin: factorycollectshow.xml.",
       "url": "files/package/interfaces/factorycollectshow.xml"
     },
     {
       "path": "package/interfaces/factorycollecttime.xml",
-      "md5": "2894e8955c252a68283bdb65da41b730",
+      "md5": "666830beec303a8949f97ab05f485c41",
       "desc": "Dark skin: factorycollecttime.xml.",
       "url": "files/package/interfaces/factorycollecttime.xml"
     },
@@ -2339,7 +2345,7 @@
     },
     {
       "path": "package/interfaces/fighthelper.xml",
-      "md5": "246609cf06212d2648082a21d09ee27a",
+      "md5": "646d0d348d00647b10856a86e5e3c494",
       "desc": "Dark skin: fighthelper.xml.",
       "url": "files/package/interfaces/fighthelper.xml"
     },
@@ -2380,6 +2386,12 @@
       "url": "files/package/interfaces/friendframe.xml"
     },
     {
+      "path": "package/interfaces/friendgroup.xml",
+      "md5": "0d824df5ce167219298126c36af93262",
+      "desc": "Dark skin: friendgroup.xml.",
+      "url": "files/package/interfaces/friendgroup.xml"
+    },
+    {
       "path": "package/interfaces/friendhistory.xml",
       "md5": "d915c3b75caf13594ae42e830f9fb770",
       "desc": "Dark skin: friendhistory.xml.",
@@ -2416,14 +2428,20 @@
       "url": "files/package/interfaces/functionunlocktip.xml"
     },
     {
+      "path": "package/interfaces/gameeventminimize.xml",
+      "md5": "37c24560060bf94958a7e644695f4d32",
+      "desc": "Dark skin: gameeventminimize.xml.",
+      "url": "files/package/interfaces/gameeventminimize.xml"
+    },
+    {
       "path": "package/interfaces/gameui.dcf",
-      "md5": "52972a29637d5ebc10ac54c559f3b070",
-      "desc": "Client tweaks (client version 16): edited gameui.dcf.",
+      "md5": "6ffd40b9593057c0b93edcabba02336b",
+      "desc": "Client tweaks (client version 18): edited gameui.dcf.",
       "url": "files/package/interfaces/gameui.dcf"
     },
     {
       "path": "package/interfaces/gameui.stf",
-      "md5": "e254a400e977aaa3e86d72c337e57b7c",
+      "md5": "1ff2a2582ea14f4b7c43415136eba9bc",
       "desc": "Game texts: shorter \"Unlock Lv\" text for the Cards window.",
       "packed": "zlib",
       "url": "files/package/interfaces/gameui.stf.z"
@@ -2586,8 +2604,8 @@
     },
     {
       "path": "package/interfaces/groupchat.xml",
-      "md5": "51b3bba5b9fb5eee008eff051bc8510a",
-      "desc": "Client tweaks (client version 16): edited groupchat.xml.",
+      "md5": "399ed7026b31bc6ad7414e3d0baaac06",
+      "desc": "Client tweaks (client version 18): edited groupchat.xml.",
       "url": "files/package/interfaces/groupchat.xml"
     },
     {
@@ -2989,25 +3007,25 @@
     {
       "path": "package/interfaces/inventory.xml",
       "md5": "067d01829c143786fe1c3d4f632d37e4",
-      "desc": "Client tweaks (client version 16): edited inventory.xml.",
+      "desc": "Client tweaks (client version 18): edited inventory.xml.",
       "url": "files/package/interfaces/inventory.xml"
     },
     {
       "path": "package/interfaces/inventoryextra1.xml",
       "md5": "47415d0daa2750f48666574f0c1d1542",
-      "desc": "Client tweaks (client version 16): edited inventoryextra1.xml.",
+      "desc": "Client tweaks (client version 18): edited inventoryextra1.xml.",
       "url": "files/package/interfaces/inventoryextra1.xml"
     },
     {
       "path": "package/interfaces/inventoryextra2.xml",
       "md5": "abd877f37a4c9638fdddff577debe57f",
-      "desc": "Client tweaks (client version 16): edited inventoryextra2.xml.",
+      "desc": "Client tweaks (client version 18): edited inventoryextra2.xml.",
       "url": "files/package/interfaces/inventoryextra2.xml"
     },
     {
       "path": "package/interfaces/inventorymax.xml",
       "md5": "070664770d8bd6cc15020130ebcfc1a4",
-      "desc": "Client tweaks (client version 16): edited inventorymax.xml.",
+      "desc": "Client tweaks (client version 18): edited inventorymax.xml.",
       "url": "files/package/interfaces/inventorymax.xml"
     },
     {
@@ -3048,7 +3066,7 @@
     },
     {
       "path": "package/interfaces/killcount.xml",
-      "md5": "2983f2d5e7c43a1dbf52821155a23e6a",
+      "md5": "509ddc2312da8d0bfd8d640576d9933b",
       "desc": "Client tweaks window: killcount.xml.",
       "url": "files/package/interfaces/killcount.xml"
     },
@@ -3123,6 +3141,12 @@
       "md5": "54d5837c52ac3144191ee35cf6bb8475",
       "desc": "Dark skin: levelhelp7.xml.",
       "url": "files/package/interfaces/levelhelp7.xml"
+    },
+    {
+      "path": "package/interfaces/linelist.xml",
+      "md5": "4c7737f8e224a0e05b44d324f7a1d33d",
+      "desc": "Dark skin: linelist.xml.",
+      "url": "files/package/interfaces/linelist.xml"
     },
     {
       "path": "package/interfaces/loot.xml",
@@ -3223,7 +3247,7 @@
     {
       "path": "package/interfaces/maillist.xml",
       "md5": "f2243acbe3e820691c40ca1f40f68c7d",
-      "desc": "Client tweaks (client version 16): edited maillist.xml.",
+      "desc": "Client tweaks (client version 18): edited maillist.xml.",
       "url": "files/package/interfaces/maillist.xml"
     },
     {
@@ -3247,13 +3271,13 @@
     {
       "path": "package/interfaces/maininfoframe.xml",
       "md5": "aea96cb521eb7ad7cc21d03409f61ea1",
-      "desc": "Client tweaks (client version 16): edited maininfoframe.xml.",
+      "desc": "Client tweaks (client version 18): edited maininfoframe.xml.",
       "url": "files/package/interfaces/maininfoframe.xml"
     },
     {
       "path": "package/interfaces/maininfoleft.xml",
       "md5": "3837f417581bd56ffd51ff978a05e744",
-      "desc": "Client tweaks (client version 16): edited maininfoleft.xml.",
+      "desc": "Client tweaks (client version 18): edited maininfoleft.xml.",
       "url": "files/package/interfaces/maininfoleft.xml"
     },
     {
@@ -3366,7 +3390,7 @@
     },
     {
       "path": "package/interfaces/message4.xml",
-      "md5": "859bd8a6f463fa15961213375e5563fb",
+      "md5": "9011b6cfec7d5e28f8df7b26c436ff91",
       "desc": "Dark skin: message4.xml.",
       "url": "files/package/interfaces/message4.xml"
     },
@@ -3393,6 +3417,78 @@
       "md5": "37c601929b5629d350e4d6b7490b7b2e",
       "desc": "Client tweaks window: minimal_custom.xml.",
       "url": "files/package/interfaces/minimal_custom.xml"
+    },
+    {
+      "path": "package/interfaces/minimizebar0.xml",
+      "md5": "421cb5c03be33619664a3beb0d195642",
+      "desc": "Dark skin: minimizebar0.xml.",
+      "url": "files/package/interfaces/minimizebar0.xml"
+    },
+    {
+      "path": "package/interfaces/minimizebar1.xml",
+      "md5": "41f9f7f9f1df57ff13e7704b8a86b4d1",
+      "desc": "Dark skin: minimizebar1.xml.",
+      "url": "files/package/interfaces/minimizebar1.xml"
+    },
+    {
+      "path": "package/interfaces/minimizebar10.xml",
+      "md5": "73d149c0e3588ad63bd74ef3f786a1e2",
+      "desc": "Dark skin: minimizebar10.xml.",
+      "url": "files/package/interfaces/minimizebar10.xml"
+    },
+    {
+      "path": "package/interfaces/minimizebar11.xml",
+      "md5": "87f718a4655cd1938ac627cbd045c81b",
+      "desc": "Dark skin: minimizebar11.xml.",
+      "url": "files/package/interfaces/minimizebar11.xml"
+    },
+    {
+      "path": "package/interfaces/minimizebar2.xml",
+      "md5": "23c47196d90f39e2eed316ba53a671c4",
+      "desc": "Dark skin: minimizebar2.xml.",
+      "url": "files/package/interfaces/minimizebar2.xml"
+    },
+    {
+      "path": "package/interfaces/minimizebar3.xml",
+      "md5": "ff91230b6cd55bcffe4a4eadf8f2be7a",
+      "desc": "Dark skin: minimizebar3.xml.",
+      "url": "files/package/interfaces/minimizebar3.xml"
+    },
+    {
+      "path": "package/interfaces/minimizebar4.xml",
+      "md5": "c450fe65b197322d141cc43d83706946",
+      "desc": "Dark skin: minimizebar4.xml.",
+      "url": "files/package/interfaces/minimizebar4.xml"
+    },
+    {
+      "path": "package/interfaces/minimizebar5.xml",
+      "md5": "359dd3272cf6b92efb59d6059b14822d",
+      "desc": "Dark skin: minimizebar5.xml.",
+      "url": "files/package/interfaces/minimizebar5.xml"
+    },
+    {
+      "path": "package/interfaces/minimizebar6.xml",
+      "md5": "82f233003383d4f0bc9926e3db90badd",
+      "desc": "Dark skin: minimizebar6.xml.",
+      "url": "files/package/interfaces/minimizebar6.xml"
+    },
+    {
+      "path": "package/interfaces/minimizebar7.xml",
+      "md5": "576e7e13735b00c3cc1abedac33f2270",
+      "desc": "Dark skin: minimizebar7.xml.",
+      "url": "files/package/interfaces/minimizebar7.xml"
+    },
+    {
+      "path": "package/interfaces/minimizebar8.xml",
+      "md5": "6cf1417a905a46f1de7995c9a046215b",
+      "desc": "Dark skin: minimizebar8.xml.",
+      "url": "files/package/interfaces/minimizebar8.xml"
+    },
+    {
+      "path": "package/interfaces/minimizebar9.xml",
+      "md5": "8c91a269482965beb4a2c6eda0f8991e",
+      "desc": "Dark skin: minimizebar9.xml.",
+      "url": "files/package/interfaces/minimizebar9.xml"
     },
     {
       "path": "package/interfaces/minishop.xml",
@@ -3426,13 +3522,13 @@
     },
     {
       "path": "package/interfaces/newauctionitemlist.xml",
-      "md5": "c2ece1d6fa4e7f1e027c5ba5297a8f16",
+      "md5": "3d165c5138ba5328236fa94cd7bd9185",
       "desc": "Dark skin: newauctionitemlist.xml.",
       "url": "files/package/interfaces/newauctionitemlist.xml"
     },
     {
       "path": "package/interfaces/newauctionsell.xml",
-      "md5": "f9ba097217f47562258babcca20f942c",
+      "md5": "a42a70b56453f4825a24e0c6654afa02",
       "desc": "Dark skin: newauctionsell.xml.",
       "url": "files/package/interfaces/newauctionsell.xml"
     },
@@ -3863,6 +3959,12 @@
       "url": "files/package/interfaces/popface.xml"
     },
     {
+      "path": "package/interfaces/poplist.xml",
+      "md5": "d02b9e599a00adfb08894611b8bb5b5e",
+      "desc": "Dark skin: poplist.xml.",
+      "url": "files/package/interfaces/poplist.xml"
+    },
+    {
       "path": "package/interfaces/practice.xml",
       "md5": "73d2119ca74f5031de765ef815739e36",
       "desc": "Dark skin: practice.xml.",
@@ -3931,7 +4033,7 @@
     {
       "path": "package/interfaces/producemake.xml",
       "md5": "ebe4bd3c552343ae3829565c7c920f2d",
-      "desc": "Client tweaks (client version 16): edited producemake.xml.",
+      "desc": "Client tweaks (client version 18): edited producemake.xml.",
       "url": "files/package/interfaces/producemake.xml"
     },
     {
@@ -4224,7 +4326,7 @@
     },
     {
       "path": "package/interfaces/questbugua.xml",
-      "md5": "9e30cc351675f1864125554a29df3e89",
+      "md5": "6a28e11e41a8939faf8ee1aab275d757",
       "desc": "Dark skin: questbugua.xml.",
       "url": "files/package/interfaces/questbugua.xml"
     },
@@ -4512,7 +4614,7 @@
     },
     {
       "path": "package/interfaces/resetresergencenumber.xml",
-      "md5": "d7d1d08653356ebe2ec5625f61b99180",
+      "md5": "06d9523a2ead2ab52d20779cb57789c6",
       "desc": "Dark skin: resetresergencenumber.xml.",
       "url": "files/package/interfaces/resetresergencenumber.xml"
     },
@@ -4536,7 +4638,7 @@
     },
     {
       "path": "package/interfaces/reviveitem.xml",
-      "md5": "60abaa211b61507d267ee1a62ffa4fa3",
+      "md5": "f5823b9cc85e77feaffbcc38ebb11765",
       "desc": "Dark skin: reviveitem.xml.",
       "url": "files/package/interfaces/reviveitem.xml"
     },
@@ -4734,20 +4836,20 @@
     },
     {
       "path": "package/interfaces/setting_fightoperation.xml",
-      "md5": "e062b4aaa96c4193195023ec5985109b",
-      "desc": "Client tweaks (client version 16): edited setting_fightoperation.xml.",
+      "md5": "99ccf2fbd61559b60c99a4e114c43161",
+      "desc": "Client tweaks (client version 18): edited setting_fightoperation.xml.",
       "url": "files/package/interfaces/setting_fightoperation.xml"
     },
     {
       "path": "package/interfaces/setting_game.xml",
-      "md5": "eb7a932db77e15cb90f4c688bcc108ed",
-      "desc": "Client tweaks (client version 16): edited setting_game.xml.",
+      "md5": "cc96bb0a3cf52d51ee4f88b8a5a2a8e7",
+      "desc": "Client tweaks (client version 18): edited setting_game.xml.",
       "url": "files/package/interfaces/setting_game.xml"
     },
     {
       "path": "package/interfaces/setting_hotkeys.xml",
-      "md5": "7821e980f935498a1949e7c28ba1feb1",
-      "desc": "Client tweaks (client version 16): edited setting_hotkeys.xml.",
+      "md5": "9bf0bbe2155a19eda8cc2fbd108a107b",
+      "desc": "Client tweaks (client version 18): edited setting_hotkeys.xml.",
       "url": "files/package/interfaces/setting_hotkeys.xml"
     },
     {
@@ -4764,25 +4866,25 @@
     },
     {
       "path": "package/interfaces/setting_quickchat.xml",
-      "md5": "3f2ce0857c04724d7eb488ab641271c4",
+      "md5": "23f78094e8fb64b751727f5cb40c4106",
       "desc": "Dark skin: setting_quickchat.xml.",
       "url": "files/package/interfaces/setting_quickchat.xml"
     },
     {
       "path": "package/interfaces/setting_system.xml",
-      "md5": "52a6810ffb8fc73970c502f73952e41d",
-      "desc": "Client tweaks (client version 16): edited setting_system.xml.",
+      "md5": "ceda62795f93ccef8210168bbbbf98ed",
+      "desc": "Client tweaks (client version 18): edited setting_system.xml.",
       "url": "files/package/interfaces/setting_system.xml"
     },
     {
       "path": "package/interfaces/setting_video.xml",
-      "md5": "1d67de43731aa542660dd22bd8b97730",
+      "md5": "f0e6d65daccec08befd55595a4e841f0",
       "desc": "Dark skin: setting_video.xml.",
       "url": "files/package/interfaces/setting_video.xml"
     },
     {
       "path": "package/interfaces/settingcombo.xml",
-      "md5": "badee980a6748d9da4b1dc4c2b4b2fd6",
+      "md5": "1ce024f00433b59ea4a48044e39b9378",
       "desc": "Dark skin: settingcombo.xml.",
       "url": "files/package/interfaces/settingcombo.xml"
     },
@@ -4794,19 +4896,19 @@
     },
     {
       "path": "package/interfaces/settingmousel.xml",
-      "md5": "7fcd1be5e375363cdbeaaa959090b26d",
+      "md5": "670bfe33cb3ae83a29ceac46695ab761",
       "desc": "Dark skin: settingmousel.xml.",
       "url": "files/package/interfaces/settingmousel.xml"
     },
     {
       "path": "package/interfaces/settingmouser.xml",
-      "md5": "fc89e1f5a8faaa6010d733c0dfd06fbc",
+      "md5": "19ec6a3183c9b4f22df5005a2797b2d4",
       "desc": "Dark skin: settingmouser.xml.",
       "url": "files/package/interfaces/settingmouser.xml"
     },
     {
       "path": "package/interfaces/settingoprconfig.xml",
-      "md5": "0e667a808917c8f33d5610de796ec961",
+      "md5": "d0955b58e6b8140f948198df69dde0be",
       "desc": "Dark skin: settingoprconfig.xml.",
       "url": "files/package/interfaces/settingoprconfig.xml"
     },
@@ -4979,6 +5081,18 @@
       "url": "files/package/interfaces/skill_tree18.xml"
     },
     {
+      "path": "package/interfaces/skillawakeleft.xml",
+      "md5": "0ea71212c235fb7ce3eebdbca78c8775",
+      "desc": "Codex skill slots above the quick slots, with your real key names.",
+      "url": "files/package/interfaces/skillawakeleft.xml"
+    },
+    {
+      "path": "package/interfaces/skillawakeright.xml",
+      "md5": "de72de7a3a099135d7a76b6ea2151592",
+      "desc": "Codex skill slots above the quick slots, with your real key names.",
+      "url": "files/package/interfaces/skillawakeright.xml"
+    },
+    {
       "path": "package/interfaces/skillawakeupgrade.xml",
       "md5": "3fc3f27602969bda1c4df3df4faf8471",
       "desc": "Dark skin: skillawakeupgrade.xml.",
@@ -5111,6 +5225,12 @@
       "url": "files/package/interfaces/skillseqnew.xml"
     },
     {
+      "path": "package/interfaces/skillseqnormalskill.xml",
+      "md5": "7946a9401746d3d1496911665c85294b",
+      "desc": "Dark skin: skillseqnormalskill.xml.",
+      "url": "files/package/interfaces/skillseqnormalskill.xml"
+    },
+    {
       "path": "package/interfaces/skillseqnormalskillbase.xml",
       "md5": "a0a79ac5aca5516cb80e0bfeb6c9631c",
       "desc": "Dark skin: skillseqnormalskillbase.xml.",
@@ -5139,6 +5259,12 @@
       "md5": "e9a9b7f02183708fb19d9a0679a24bbe",
       "desc": "Dark skin: skillspquick.xml.",
       "url": "files/package/interfaces/skillspquick.xml"
+    },
+    {
+      "path": "package/interfaces/skillstance.xml",
+      "md5": "d0dadc0aa779fa6c302fc88f3e2678fb",
+      "desc": "Dark skin: skillstance.xml.",
+      "url": "files/package/interfaces/skillstance.xml"
     },
     {
       "path": "package/interfaces/skillsutra.xml",
@@ -5257,7 +5383,7 @@
     {
       "path": "package/interfaces/storage.xml",
       "md5": "51ed0db4505618335b739fd6b525ea87",
-      "desc": "Client tweaks (client version 16): edited storage.xml.",
+      "desc": "Client tweaks (client version 18): edited storage.xml.",
       "url": "files/package/interfaces/storage.xml"
     },
     {
@@ -5291,6 +5417,12 @@
       "url": "files/package/interfaces/superhorn.xml"
     },
     {
+      "path": "package/interfaces/sutramodel.xml",
+      "md5": "bd8164eeed2d5f381b42d60c883cadf0",
+      "desc": "Dark skin: sutramodel.xml.",
+      "url": "files/package/interfaces/sutramodel.xml"
+    },
+    {
       "path": "package/interfaces/sutrapotential.xml",
       "md5": "01ce6f36f6453de9d7cfa6aae202bfa9",
       "desc": "Dark skin: sutrapotential.xml.",
@@ -5303,6 +5435,12 @@
       "url": "files/package/interfaces/sutrapotentialpoint.xml"
     },
     {
+      "path": "package/interfaces/swc_action.xml",
+      "md5": "d3cf194af99c14266758a8a5ee95c24b",
+      "desc": "Action mode button on the screen.",
+      "url": "files/package/interfaces/swc_action.xml"
+    },
+    {
       "path": "package/interfaces/swc_dots.xml",
       "md5": "30490c2c7686263cbb3ea3cbd7f926ca",
       "desc": "Dark skin: swc_dots.xml.",
@@ -5310,15 +5448,21 @@
     },
     {
       "path": "package/interfaces/swc_quick.xml",
-      "md5": "2ac5cc05abed6e2503c6bb9ccfea9428",
-      "desc": "Client tweaks (client version 16): edited swc_quick.xml.",
+      "md5": "46f0145da72998f867fd3b67069a9d7c",
+      "desc": "Client tweaks (client version 18): edited swc_quick.xml.",
       "url": "files/package/interfaces/swc_quick.xml"
     },
     {
       "path": "package/interfaces/swc_topbar.xml",
-      "md5": "cc4a5a40ff179efb8fc3a46fc9eeed8c",
-      "desc": "Client tweaks (client version 16): edited swc_topbar.xml.",
+      "md5": "7848826914d04dbd2a0976597ed049fe",
+      "desc": "Client tweaks (client version 18): edited swc_topbar.xml.",
       "url": "files/package/interfaces/swc_topbar.xml"
+    },
+    {
+      "path": "package/interfaces/swc_track.xml",
+      "md5": "e49932ca0f78b511fdb37795676268d4",
+      "desc": "Track window with Tracked and Foe tabs.",
+      "url": "files/package/interfaces/swc_track.xml"
     },
     {
       "path": "package/interfaces/swornfriendcreate.xml",
@@ -5379,6 +5523,30 @@
       "md5": "300d484a6897b0f808696161361df953",
       "desc": "Dark skin: swornsubregular.xml.",
       "url": "files/package/interfaces/swornsubregular.xml"
+    },
+    {
+      "path": "package/interfaces/targetmonsternpc.xml",
+      "md5": "3bcbd8a9c911d2c0e3264eee35be75e9",
+      "desc": "Target frame with the distance.",
+      "url": "files/package/interfaces/targetmonsternpc.xml"
+    },
+    {
+      "path": "package/interfaces/targetpet.xml",
+      "md5": "4b1e4a431cef78c22b6ee4e640aa7ca3",
+      "desc": "Target frame with the distance.",
+      "url": "files/package/interfaces/targetpet.xml"
+    },
+    {
+      "path": "package/interfaces/targetplayer.xml",
+      "md5": "5b003f6869481ae75dfef556e67aff89",
+      "desc": "Target frame with the distance.",
+      "url": "files/package/interfaces/targetplayer.xml"
+    },
+    {
+      "path": "package/interfaces/taskaction.xml",
+      "md5": "edc0f58722a159d8eebb39f7cd262b90",
+      "desc": "Dark skin: taskaction.xml.",
+      "url": "files/package/interfaces/taskaction.xml"
     },
     {
       "path": "package/interfaces/taskawardtip.xml",
@@ -5529,6 +5697,12 @@
       "md5": "f30c93c3b51730f1bd02aa5e5dc6cf6b",
       "desc": "Dark skin: teamvote.xml.",
       "url": "files/package/interfaces/teamvote.xml"
+    },
+    {
+      "path": "package/interfaces/telebuff.xml",
+      "md5": "ea8593e3c76c10e6e2c914cc80dc6efa",
+      "desc": "Dark skin: telebuff.xml.",
+      "url": "files/package/interfaces/telebuff.xml"
     },
     {
       "path": "package/interfaces/template3.xml",
@@ -5784,7 +5958,7 @@
     },
     {
       "path": "package/interfaces/xajhassist.xml",
-      "md5": "c88ee336a7c836b20e1d0818d66fc5d5",
+      "md5": "ed64c864baa484abe384607fc18b9697",
       "desc": "Dark skin: xajhassist.xml.",
       "url": "files/package/interfaces/xajhassist.xml"
     },
@@ -5844,7 +6018,7 @@
     },
     {
       "path": "package/interfaces/xunbaomain.xml",
-      "md5": "e1d6ee0027a9aaf22727121b45a8dc93",
+      "md5": "7cc3a222f515656c1a9c9042b420a0a4",
       "desc": "Dark skin: xunbaomain.xml.",
       "url": "files/package/interfaces/xunbaomain.xml"
     },
@@ -5855,9 +6029,15 @@
       "url": "files/package/interfaces/zone.xml"
     },
     {
+      "path": "package/script/desc_text.lua",
+      "md5": "08a1e24424c6af60f47202fd3e99e03a",
+      "desc": "Game texts with our corrections.",
+      "url": "files/package/script/desc_text.lua"
+    },
+    {
       "path": "package/script/instance_client.lua",
       "md5": "d7b82663e63e965a6ff4f1db90a35e46",
-      "desc": "Client tweaks (client version 16): edited instance_client.lua.",
+      "desc": "Client tweaks (client version 18): edited instance_client.lua.",
       "packed": "zlib",
       "url": "files/package/script/instance_client.lua.z"
     },
@@ -5881,8 +6061,8 @@
     },
     {
       "path": "package/script/interfaces/gameui.lua",
-      "md5": "e2115fca167e7af4d9bc9fcd9af4c2ae",
-      "desc": "Client tweaks (client version 16): edited interfaces/gameui.lua.",
+      "md5": "b9a14533f83099ec442ab8d342e5cdef",
+      "desc": "Client tweaks (client version 18): edited interfaces/gameui.lua.",
       "packed": "zlib",
       "url": "files/package/script/interfaces/gameui.lua.z"
     },
@@ -5947,6 +6127,12 @@
       "url": "files/package/script/interfaces/setting_system.lua"
     },
     {
+      "path": "package/script/interfaces/swc_action.lua",
+      "md5": "d9ce8995cc2f72d14ffd6ed45d75e4bc",
+      "desc": "Script of the Action mode button.",
+      "url": "files/package/script/interfaces/swc_action.lua"
+    },
+    {
       "path": "package/script/interfaces/swc_dots.lua",
       "md5": "7ffb2050c3f5c1fcf308c240c6238b89",
       "desc": "Client tweaks script: interfaces/swc_dots.lua.",
@@ -5961,8 +6147,14 @@
     {
       "path": "package/script/interfaces/swc_topbar.lua",
       "md5": "8a27424b11c9777f0b4c30fdb49c7856",
-      "desc": "Client tweaks (client version 16): edited interfaces/swc_topbar.lua.",
+      "desc": "Client tweaks (client version 18): edited interfaces/swc_topbar.lua.",
       "url": "files/package/script/interfaces/swc_topbar.lua"
+    },
+    {
+      "path": "package/script/interfaces/swc_track.lua",
+      "md5": "08f368749f7983f3be4d3a70297decb9",
+      "desc": "Script of the Track window.",
+      "url": "files/package/script/interfaces/swc_track.lua"
     },
     {
       "path": "package/surfaces/xajh/swc/小按钮_不可用.tga",
@@ -6140,6 +6332,12 @@
       "url": "files/package/surfaces/xajh/swc2/head.tga"
     },
     {
+      "path": "package/surfaces/xajh/swc2/hud_bg.tga",
+      "md5": "739467cedfb271e518479c07b5a37b67",
+      "desc": "Dark skin: texture hud_bg.tga.",
+      "url": "files/package/surfaces/xajh/swc2/hud_bg.tga"
+    },
+    {
       "path": "package/surfaces/xajh/swc2/inset.tga",
       "md5": "1d9aff4b5621f5ce6f7d570f41064d9f",
       "desc": "Dark skin: texture inset.tga.",
@@ -6180,6 +6378,18 @@
       "md5": "c08cdef9add6e4ad3771491ef38f4e7e",
       "desc": "Dark skin: texture line_gold.tga.",
       "url": "files/package/surfaces/xajh/swc2/line_gold.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/mark_leader.tga",
+      "md5": "01db41b6b2bb5367b95d3ae2d094ed79",
+      "desc": "Dark skin: texture mark_leader.tga.",
+      "url": "files/package/surfaces/xajh/swc2/mark_leader.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/mark_party.tga",
+      "md5": "03d32f8a60c08406bc9e10c651500fa5",
+      "desc": "Dark skin: texture mark_party.tga.",
+      "url": "files/package/surfaces/xajh/swc2/mark_party.tga"
     },
     {
       "path": "package/surfaces/xajh/swc2/minus_d.tga",
@@ -6944,6 +7154,12 @@
       "url": "files/package/surfaces/xajh/swc2/r/tab_h_164x30.tga"
     },
     {
+      "path": "package/surfaces/xajh/swc2/r/tab_h_196x30.tga",
+      "md5": "4784e1eae14d97a129ddd18a5d651b46",
+      "desc": "Dark skin: texture r/tab_h_196x30.tga.",
+      "url": "files/package/surfaces/xajh/swc2/r/tab_h_196x30.tga"
+    },
+    {
       "path": "package/surfaces/xajh/swc2/r/tab_h_33x30.tga",
       "md5": "536680045435eed8edcf275cad58dacd",
       "desc": "Dark skin: texture r/tab_h_33x30.tga.",
@@ -7286,6 +7502,12 @@
       "url": "files/package/surfaces/xajh/swc2/r/tab_n_164x30.tga"
     },
     {
+      "path": "package/surfaces/xajh/swc2/r/tab_n_196x30.tga",
+      "md5": "926735bbe46ac96dee0f6715552771b3",
+      "desc": "Dark skin: texture r/tab_n_196x30.tga.",
+      "url": "files/package/surfaces/xajh/swc2/r/tab_n_196x30.tga"
+    },
+    {
       "path": "package/surfaces/xajh/swc2/r/tab_n_33x30.tga",
       "md5": "91be88cd19cbe8d84a219448ef35b9c5",
       "desc": "Dark skin: texture r/tab_n_33x30.tga.",
@@ -7626,6 +7848,12 @@
       "md5": "c145490b280e9f70c23de7d2bf584820",
       "desc": "Dark skin: texture r/tab_s_164x30.tga.",
       "url": "files/package/surfaces/xajh/swc2/r/tab_s_164x30.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/r/tab_s_196x30.tga",
+      "md5": "741999017c6f025c7ab5e9eba618d198",
+      "desc": "Dark skin: texture r/tab_s_196x30.tga.",
+      "url": "files/package/surfaces/xajh/swc2/r/tab_s_196x30.tga"
     },
     {
       "path": "package/surfaces/xajh/swc2/r/tab_s_33x30.tga",
@@ -7974,6 +8202,126 @@
       "md5": "99d03418202cf97e6cfd0be496ae3c9b",
       "desc": "Dark skin: texture tab_s.tga.",
       "url": "files/package/surfaces/xajh/swc2/tab_s.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/trk_add_d.tga",
+      "md5": "b82b5846d6671df5363f4bc4cb01b194",
+      "desc": "Dark skin: texture trk_add_d.tga.",
+      "url": "files/package/surfaces/xajh/swc2/trk_add_d.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/trk_add_h.tga",
+      "md5": "fb3b56d3d88f083590d80f74128c6309",
+      "desc": "Dark skin: texture trk_add_h.tga.",
+      "url": "files/package/surfaces/xajh/swc2/trk_add_h.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/trk_add_n.tga",
+      "md5": "fcdf7d196f3f22be981fa860f3ee2d9e",
+      "desc": "Dark skin: texture trk_add_n.tga.",
+      "url": "files/package/surfaces/xajh/swc2/trk_add_n.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/trk_add_x.tga",
+      "md5": "3ed80431614fffa24ccdf3a87d317163",
+      "desc": "Dark skin: texture trk_add_x.tga.",
+      "url": "files/package/surfaces/xajh/swc2/trk_add_x.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/trk_del_d.tga",
+      "md5": "28d4164ab16349ceeb19e31c5b15b28b",
+      "desc": "Dark skin: texture trk_del_d.tga.",
+      "url": "files/package/surfaces/xajh/swc2/trk_del_d.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/trk_del_h.tga",
+      "md5": "402a0392f61d0b17345b76162fa52427",
+      "desc": "Dark skin: texture trk_del_h.tga.",
+      "url": "files/package/surfaces/xajh/swc2/trk_del_h.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/trk_del_n.tga",
+      "md5": "b6634065dab17283162a428224253b98",
+      "desc": "Dark skin: texture trk_del_n.tga.",
+      "url": "files/package/surfaces/xajh/swc2/trk_del_n.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/trk_del_x.tga",
+      "md5": "3bfeb9f47151f50a80cdb82537340c13",
+      "desc": "Dark skin: texture trk_del_x.tga.",
+      "url": "files/package/surfaces/xajh/swc2/trk_del_x.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/trk_find_d.tga",
+      "md5": "c7ded51fbad4acb87ccb741b1430c14d",
+      "desc": "Dark skin: texture trk_find_d.tga.",
+      "url": "files/package/surfaces/xajh/swc2/trk_find_d.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/trk_find_h.tga",
+      "md5": "f03b34cfaf2b322c863a4105c9c3012e",
+      "desc": "Dark skin: texture trk_find_h.tga.",
+      "url": "files/package/surfaces/xajh/swc2/trk_find_h.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/trk_find_n.tga",
+      "md5": "5e69bbbbe659a1824f137411333b16fe",
+      "desc": "Dark skin: texture trk_find_n.tga.",
+      "url": "files/package/surfaces/xajh/swc2/trk_find_n.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/trk_find_x.tga",
+      "md5": "7938e320460a29e762c54153b40d2c75",
+      "desc": "Dark skin: texture trk_find_x.tga.",
+      "url": "files/package/surfaces/xajh/swc2/trk_find_x.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/trk_go_d.tga",
+      "md5": "021040c86751dbc0640fb49e690d8c23",
+      "desc": "Dark skin: texture trk_go_d.tga.",
+      "url": "files/package/surfaces/xajh/swc2/trk_go_d.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/trk_go_h.tga",
+      "md5": "5e4f7a6561997b219e905ea9360a70bc",
+      "desc": "Dark skin: texture trk_go_h.tga.",
+      "url": "files/package/surfaces/xajh/swc2/trk_go_h.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/trk_go_n.tga",
+      "md5": "4f58476c05f565bd9d6f6ef44a4094b5",
+      "desc": "Dark skin: texture trk_go_n.tga.",
+      "url": "files/package/surfaces/xajh/swc2/trk_go_n.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/trk_go_x.tga",
+      "md5": "08fc6b2824bba0dc1638ece6908af9b2",
+      "desc": "Dark skin: texture trk_go_x.tga.",
+      "url": "files/package/surfaces/xajh/swc2/trk_go_x.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/trk_say_d.tga",
+      "md5": "e7dc27074935ec92fb01b37a0c6a438c",
+      "desc": "Dark skin: texture trk_say_d.tga.",
+      "url": "files/package/surfaces/xajh/swc2/trk_say_d.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/trk_say_h.tga",
+      "md5": "f218ab237a0ecb74937e27c7b9614aa4",
+      "desc": "Dark skin: texture trk_say_h.tga.",
+      "url": "files/package/surfaces/xajh/swc2/trk_say_h.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/trk_say_n.tga",
+      "md5": "ac1a7f25b8b3eed3a7c0d5359e8675bc",
+      "desc": "Dark skin: texture trk_say_n.tga.",
+      "url": "files/package/surfaces/xajh/swc2/trk_say_n.tga"
+    },
+    {
+      "path": "package/surfaces/xajh/swc2/trk_say_x.tga",
+      "md5": "add07b067b087d19e9437c862dbba720",
+      "desc": "Dark skin: texture trk_say_x.tga.",
+      "url": "files/package/surfaces/xajh/swc2/trk_say_x.tga"
     },
     {
       "path": "package/surfaces/xajh/swc2/up_d.tga",
